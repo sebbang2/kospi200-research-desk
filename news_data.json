@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:04:44+09:00",
+  "generated_at": "2026-12-25T23:19:11+09:00",
   "status": "PARTIAL",
   "source": "Google News RSS public search; article body not copied",
   "keywords": [
@@ -102,10 +102,10 @@
     ]
   },
   "signal_keywords_by_ticker": {
-    "005930": [
+    "000660": [
       "단독"
     ],
-    "000660": [
+    "005930": [
       "단독"
     ],
     "009540": [
@@ -126,11 +126,17 @@
     "034730": [
       "단독"
     ],
+    "028050": [
+      "수주"
+    ],
     "066570": [
       "상용화"
     ],
     "003550": [
       "상용화"
+    ],
+    "011070": [
+      "진출"
     ],
     "278470": [
       "진출"
@@ -192,29 +198,42 @@
     "003670": "https://news.google.com/rss/search?q=%22%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "272210": "https://news.google.com/rss/search?q=%22%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "030200": "https://news.google.com/rss/search?q=%22KT%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "011070": "https://news.google.com/rss/search?q=%22LG%EC%9D%B4%EB%85%B8%ED%85%8D%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "047810": "https://news.google.com/rss/search?q=%22%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "307950": "https://news.google.com/rss/search?q=%22%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "000720": "https://news.google.com/rss/search?q=%22%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "005830": "https://news.google.com/rss/search?q=%22DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "078930": "https://news.google.com/rss/search?q=%22GS%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "003230": "https://news.google.com/rss/search?q=%22%EC%82%BC%EC%96%91%EC%8B%9D%ED%92%88%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "071050": "https://news.google.com/rss/search?q=%22%ED%95%9C%EA%B5%AD%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "259960": "https://news.google.com/rss/search?q=%22%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "323410": "https://news.google.com/rss/search?q=%22%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "005940": "https://news.google.com/rss/search?q=%22NH%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "003490": "https://news.google.com/rss/search?q=%22%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "006260": "https://news.google.com/rss/search?q=%22LS%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "047050": "https://news.google.com/rss/search?q=%22%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B8%ED%84%B0%EB%82%B4%EC%85%94%EB%84%90%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "443060": "https://news.google.com/rss/search?q=%22HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "028050": "https://news.google.com/rss/search?q=%22%EC%82%BC%EC%84%B1E%26A%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "016360": "https://news.google.com/rss/search?q=%22%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "161390": "https://news.google.com/rss/search?q=%22%ED%95%9C%EA%B5%AD%ED%83%80%EC%9D%B4%EC%96%B4%EC%95%A4%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "090430": "https://news.google.com/rss/search?q=%22%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "180640": "https://news.google.com/rss/search?q=%22%ED%95%9C%EC%A7%84%EC%B9%BC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "007660": "https://news.google.com/rss/search?q=%22%EC%9D%B4%EC%88%98%ED%8E%98%ED%83%80%EC%8B%9C%EC%8A%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "352820": "https://news.google.com/rss/search?q=%22%ED%95%98%EC%9D%B4%EB%B8%8C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "009830": "https://news.google.com/rss/search?q=%22%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "039490": "https://news.google.com/rss/search?q=%22%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "064400": "https://news.google.com/rss/search?q=%22LG%EC%94%A8%EC%97%94%EC%97%90%EC%8A%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
-    "021240": "https://news.google.com/rss/search?q=%22%EC%BD%94%EC%9B%A8%EC%9D%B4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "000100": "https://news.google.com/rss/search?q=%22%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "326030": "https://news.google.com/rss/search?q=%22SK%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "047040": "https://news.google.com/rss/search?q=%22%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "032640": "https://news.google.com/rss/search?q=%22LG%EC%9C%A0%ED%94%8C%EB%9F%AC%EC%8A%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "000880": "https://news.google.com/rss/search?q=%22%ED%95%9C%ED%99%94%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "377300": "https://news.google.com/rss/search?q=%22%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
-    "267270": "https://news.google.com/rss/search?q=%22HD%EA%B1%B4%EC%84%A4%EA%B8%B0%EA%B3%84%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "241560": "https://news.google.com/rss/search?q=%22%EB%91%90%EC%82%B0%EB%B0%A5%EC%BA%A3%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "029780": "https://news.google.com/rss/search?q=%22%EC%82%BC%EC%84%B1%EC%B9%B4%EB%93%9C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "128940": "https://news.google.com/rss/search?q=%22%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
-    "001440": "https://news.google.com/rss/search?q=%22%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "062040": "https://news.google.com/rss/search?q=%22%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "175330": "https://news.google.com/rss/search?q=%22JB%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "271560": "https://news.google.com/rss/search?q=%22%EC%98%A4%EB%A6%AC%EC%98%A8%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "010060": "https://news.google.com/rss/search?q=%22OCI%ED%99%80%EB%94%A9%EC%8A%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "036570": "https://news.google.com/rss/search?q=%22NC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
@@ -238,7 +257,6 @@
     "036460": "https://news.google.com/rss/search?q=%22%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "161890": "https://news.google.com/rss/search?q=%22%ED%95%9C%EA%B5%AD%EC%BD%9C%EB%A7%88%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "028670": "https://news.google.com/rss/search?q=%22%ED%8C%AC%EC%98%A4%EC%85%98%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
-    "251270": "https://news.google.com/rss/search?q=%22%EB%84%B7%EB%A7%88%EB%B8%94%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "192820": "https://news.google.com/rss/search?q=%22%EC%BD%94%EC%8A%A4%EB%A7%A5%EC%8A%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "008930": "https://news.google.com/rss/search?q=%22%ED%95%9C%EB%AF%B8%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "035250": "https://news.google.com/rss/search?q=%22%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
@@ -253,6 +271,7 @@
     "139130": "https://news.google.com/rss/search?q=%22iM%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "483650": "https://news.google.com/rss/search?q=%22%EB%8B%AC%EB%B0%94%EA%B8%80%EB%A1%9C%EB%B2%8C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "375500": "https://news.google.com/rss/search?q=%22DL%EC%9D%B4%EC%95%A4%EC%94%A8%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
+    "004370": "https://news.google.com/rss/search?q=%22%EB%86%8D%EC%8B%AC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "007340": "https://news.google.com/rss/search?q=%22DN%EC%98%A4%ED%86%A0%EB%AA%A8%ED%8B%B0%EB%B8%8C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "026960": "https://news.google.com/rss/search?q=%22%EB%8F%99%EC%84%9C%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
     "282330": "https://news.google.com/rss/search?q=%22BGF%EB%A6%AC%ED%85%8C%EC%9D%BC%22+%28%ED%9D%91%EC%9E%90+OR+%EB%8C%80%ED%8F%AD%EA%B0%9C%EC%84%A0+OR+%EB%8B%A8%EB%8F%85+OR+%EB%8F%85%EC%A0%90+OR+%EC%83%81%EC%9A%A9%ED%99%94+OR+%EC%A7%84%EC%B6%9C+OR+%EC%88%98%EC%A3%BC+OR+%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD+OR+%EC%8B%A4%EC%A0%81%EA%B0%9C%EC%84%A0+OR+%EC%8B%A0%EA%B7%9C%EA%B3%A0%EA%B0%9D%29&hl=ko&gl=KR&ceid=KR:ko",
@@ -322,92 +341,52 @@
   },
   "failures": [
     {
-      "ticker": "011070",
-      "company": "LG이노텍",
+      "ticker": "021240",
+      "company": "코웨이",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "ticker": "047810",
-      "company": "한국항공우주",
+      "ticker": "267270",
+      "company": "HD건설기계",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "ticker": "005830",
-      "company": "DB손해보험",
+      "ticker": "001440",
+      "company": "대한전선",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "ticker": "003230",
-      "company": "삼양식품",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "071050",
-      "company": "한국금융지주",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "323410",
-      "company": "카카오뱅크",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "005940",
-      "company": "NH투자증권",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "443060",
-      "company": "HD현대마린솔루션",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "028050",
-      "company": "삼성E&A",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "161390",
-      "company": "한국타이어앤테크놀로지",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "090430",
-      "company": "아모레퍼시픽",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "180640",
-      "company": "한진칼",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "352820",
-      "company": "하이브",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "032640",
-      "company": "LG유플러스",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "241560",
-      "company": "두산밥캣",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "175330",
-      "company": "JB금융지주",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "ticker": "004370",
-      "company": "농심",
+      "ticker": "251270",
+      "company": "넷마블",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "articles": [
+    {
+      "title": "정관장, KT 꺾고 3연패 탈출…단독 선두 복귀 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14bHdyNVVsZllublFIYVg1QUUzTXBEZUlZQ2VmWVV1NGNnUjFqczZsZ09XbkhyQ0Y5NW9IeUJDNVVVYVotU1ZUTlhNVQ?oc=5",
+      "source": "재경일보",
+      "published_raw": "Fri, 25 Dec 2026 11:49:24 GMT",
+      "date": "2026-12-25",
+      "time": "20:49",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "9b31cddd7febe800",
+      "ticker": "030200",
+      "company": "KT",
+      "sector": "",
+      "sources": [
+        "재경일보"
+      ],
+      "signal_keywords": [
+        "단독"
+      ],
+      "signal_major_article_count": {
+        "단독": 7
+      }
+    },
     {
       "title": "정지석 17점 트리플크라운…대한항공, OK저축은행 꺾고 5연승 단독 선두 - 제민일보",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NUFdBZURCTEtmQ215QTNZZHZvcVF6ekpzRmdibzVvZm04SjlobTFJRXNUeHQtcG9pTXAwa0ptdnd5dzB2bWtIeFRfX2RHTXkzMUZqYzhZYWpuYXlMMjV5UDZnTWh0Qk0?oc=5",
@@ -451,7 +430,7 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8천억 투입 - 한국경제",
+      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입 - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JS09GeWV2enNybHhqQ0Z3dWVJS1h2dVNXQlcySDJabWJneDhSTjN4cTZnRWg3SVRKMHJBc1ZOQTItUWxBTlRUUGZqN3d3RGZTOUYycEZIT3V1UQ?oc=5",
       "source": "한국경제",
       "published_raw": "Fri, 25 Dec 2026 08:59:49 GMT",
@@ -461,7 +440,7 @@
         "단독"
       ],
       "news_score": 2,
-      "id": "8992fcbfc4b498dc",
+      "id": "d16474499a0451e6",
       "ticker": "009150",
       "company": "삼성전기",
       "sector": "",
@@ -472,29 +451,25 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "[단독] 'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15ZjA3RGEwbXM2NGRoQklHQjNueHVJYmtFZThFc1dBNG56UXZONE9ocURPZlE1NEhSN2dHWDR3WjBObko3TEhPQmozMVEyUQ?oc=5",
-      "source": "매일경제",
-      "published_raw": "Fri, 25 Dec 2026 08:34:09 GMT",
+      "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가? - https://www.moneystorm.kr/",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
+      "source": "https://www.moneystorm.kr/",
+      "published_raw": "Fri, 25 Dec 2026 08:57:40 GMT",
       "date": "2026-12-25",
-      "time": "17:34",
+      "time": "17:57",
       "matched_keywords": [
-        "단독"
+        "수주"
       ],
-      "news_score": 2,
-      "id": "592d97c5f11867af",
-      "ticker": "005930",
-      "company": "삼성전자",
+      "news_score": 3,
+      "id": "0382393f5bd33416",
+      "ticker": "078930",
+      "company": "GS",
       "sector": "",
       "sources": [
-        "매일경제"
+        "https://www.moneystorm.kr/"
       ],
-      "signal_keywords": [
-        "단독"
-      ],
-      "signal_major_article_count": {
-        "단독": 3
-      }
+      "signal_keywords": [],
+      "signal_major_article_count": {}
     },
     {
       "title": "[단독] SK하이닉스, 대만협업 강화…핵심 메모리 인재 현지 투입 - 매일경제",
@@ -518,7 +493,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -627,25 +602,29 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "삼성SDI, 2조 원대 미국 ESS 시장 진출... 전기차 배터리 라인 LFP 전환 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUtxSG1zZENLak85amZGZi1MQ1dYLTZHRm91MU5KVmFaMFI5R1BNN204T2FnZWFWV3poVmVfdlhXUENGSHZySmdFQ0lTV3p1MUFINVRkSi1CSnVtYTdQRFl6UHdxZlNHamNEQ3BWNE5BMFFuVkNyOE42dGxxcFhGWlEtVkZ4eUxSYzRQMEgxbG9rQy1udUNwY2tzczFmNGNNMmVMM0E4Um4wVFhkYWJEOGc3MUlqM1pRcDhZY0h4dUxwc2d0cWxKdlR0bHhIRUJaZzNGOVZn?oc=5",
-      "source": "다나와 자동차",
-      "published_raw": "Fri, 25 Dec 2026 06:38:34 GMT",
+      "title": "[단독] 삼성이 만든 휴머노이드, CES서 K팝 아이돌과 손발 맞춘다 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jbUVRMUJSS0JsUFBrQ2VmYzBFZWQwM0VldmU0c1dWR0MzLVNVSTJGa1ZsTkUxS2xNdHFmQUItTnBLREhVd3Z4VllUTlR6eXBUQTNOejNR?oc=5",
+      "source": "매일경제",
+      "published_raw": "Fri, 25 Dec 2026 06:30:16 GMT",
       "date": "2026-12-25",
-      "time": "15:38",
+      "time": "15:30",
       "matched_keywords": [
-        "진출"
+        "단독"
       ],
       "news_score": 2,
-      "id": "ebcdac6f89cb4eda",
-      "ticker": "006400",
-      "company": "삼성SDI",
+      "id": "7f71b36a0de811d6",
+      "ticker": "005930",
+      "company": "삼성전자",
       "sector": "",
       "sources": [
-        "다나와 자동차"
+        "매일경제"
       ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
+      "signal_keywords": [
+        "단독"
+      ],
+      "signal_major_article_count": {
+        "단독": 3
+      }
     },
     {
       "title": "정관장, kt 85-70 꺾고 3연패 탈출…단독 선두 복귀 - 재경일보",
@@ -704,6 +683,27 @@
         "흑자"
       ],
       "news_score": 4,
+      "id": "a8bad8f7914b08a9",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "블로터"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[손해율 워치] 현대해상 車보험 빅4 최저…'흑자전환' 남은 과제는 - 블로터",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uaVJIZHZIUnJPTFU5cW5jZE9IRHNCdWx0My1tQXBkVTZBQ09ub3YwZTlEYTYzVWNDSEZ5eDJqRFN3S0xha1oyMTNFRDdKU0MtTWpNVDZmU1Nkb3d1N2k0Q3BSU1JrWHAz0gFsQVVfeXFMTmdza2wyUEktYlRlYnJMX3hXTDl4UmtQbHdLaC1LVTczU3pFSndVTDdTN043dzF2QlB5SlVlN1kyQklxZURGaUZHMGJHXzljSEp5VGw5bzMwZGhza25UTVdNdUNBUThCN2x0X2VM?oc=5",
+      "source": "블로터",
+      "published_raw": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "date": "2026-12-25",
+      "time": "14:00",
+      "matched_keywords": [
+        "흑자"
+      ],
+      "news_score": 4,
       "id": "44f0db597d67520b",
       "ticker": "001450",
       "company": "현대해상",
@@ -736,22 +736,43 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "25점차 뒤집기 삼성, 대역전극으로 KCC 제압…단독 선두 유지 - 뉴스통",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkVkVFRoZ1ZuYWVZT28ycVo5LTZqZDlqRE4wYW0wNnZZNXBzNHBPeU94bm1fanhDRGM5QTBqNUs3RkI5WlpDOFZ6Z21QSW5IQjVDRjBJd2NFeHJzSTExbWJBanRlUElUOHFTSGZPNjU3blMzdldRVElkanVHTl95eEFsVmttZ0tlRWQ0Z1A3WThHQnZhb085QmJqRWxjM0pwU2pEczhZeEFlUGs0R1RWTGNMd2Q?oc=5",
-      "source": "뉴스통",
-      "published_raw": "Fri, 25 Dec 2026 03:11:15 GMT",
+      "title": "한국타이어, WRC 12라운드 ‘칠레 랠리’에 레이싱 타이어 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMlVOUHR3c2tLeFQzTjF0N1BMU09paEhxbGFHZWIwUkpxbl9HWmtFeFRKZWNTWElwQzItNEZ4YUplSkxWM24yUENZZ1N6VmIzOTdVdGxrenZYNFdsMFJfNEZsdGxDU0pvN05zdFRzWE9GMnJEVjUtTmx0ZjFQSndjaGsyamwzdjNkR3BIc2JSOGRydWlLbElnRDVySVpJalVpV3BF?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Fri, 25 Dec 2026 02:49:14 GMT",
       "date": "2026-12-25",
-      "time": "12:11",
+      "time": "11:49",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "b3bbf84bc8586fd2",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "KCC모터스, 찾아가는 시승 서비스 ‘Honda Easy Go’ 단독 운영 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2xxU19lcC1LZ2JkUF8xcVRUMHljR1lDSEpDeW4zTzB0LW1MRWRMQWFQejZaSDRsT0VMNldFcHFyODR5bnZqWnl1LTB6VHgzNFpSalZ2MjEyeGhsaVl3MUVXQzducm1qYWZzeFJEMFlxNElVUy16ZW0xcVJqUl9vY0RR?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Fri, 25 Dec 2026 02:27:29 GMT",
+      "date": "2026-12-25",
+      "time": "11:27",
       "matched_keywords": [
         "단독"
       ],
       "news_score": 2,
-      "id": "555edaeea2de2a4d",
+      "id": "2f920393a80f24dc",
       "ticker": "002380",
       "company": "KCC",
       "sector": "",
       "sources": [
-        "뉴스통"
+        "다나와 자동차"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -799,27 +820,6 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "현대건설, '디에이치 반포124' 1801가구 일반분양…동부건설, 광주 반도체 시설 수주 - 데일리팝",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qbkltS0hzWGNOb1pwRE9FOXVia0sya2hfcWdoU3VwcHJvUWltU3hlTkRQTXpvUTJzRmlFTFdBSHpuTnEyMnVKMzRuTjVfLWtaOFBLclZ0Zmw5YmJsM1lkLWhraUxSTzlm?oc=5",
-      "source": "데일리팝",
-      "published_raw": "Fri, 25 Dec 2026 01:08:00 GMT",
-      "date": "2026-12-25",
-      "time": "10:08",
-      "matched_keywords": [
-        "수주"
-      ],
-      "news_score": 3,
-      "id": "fe20bc91e496a5fc",
-      "ticker": "000720",
-      "company": "현대건설",
-      "sector": "",
-      "sources": [
-        "데일리팝"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
       "title": "[단독] 금호 SLM, 2027 뉘르부르크링 24시간 내구레이스 출전 추진 - 오토레이싱",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KcXJpZjdodDhNeU8tb09FUDVpSWtJd2xNZHZtSmVhNWpsSkYwVmlNQUtsRVhGeXFvN3ozNG9ZdXl2OWFrUXRteHh6R2k4clE2OUtxWVg3UmE2TTVORkVKLU5jbk5CZlVpRFdmUF9qNA?oc=5",
       "source": "오토레이싱",
@@ -841,6 +841,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "현대글로비스, 네덜란드 암스테르담항에 유럽 첫 단독 완성차 물류 허브 구축 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPR29HaXpmVHd6YzU0MmhzdFU2RE0zRHN5NHl6ek5HRVdZUHY2RXM3dG1yV3VaTUQzWjJwclU3a01BOE5BWV8yd2JnU2dseDRDRWw4WnZHblcySnJ2YlJOM0dJZXdUNTVnbzdYLURHM2xtNi1xR3pua0FaY1R4dnZROVRFbW9NU29lRC1hekRFS2wyOEdCR3R6LWQ2Skt2YTlySHFvdWZlWTRSYm9mSG1fVVJIblBWVnJVcng5cnBESHZjQVd4Wmp4bV9ROGx6LUFrcjFmb2tGQ3lSRElab3ppUVNxMno2cGxTQ0VuYUNlaHVYYmdnUTFfM2xRampBTFk4QzFiRGR3?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Fri, 25 Dec 2026 01:04:26 GMT",
+      "date": "2026-12-25",
+      "time": "10:04",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "9e21af8933564bf8",
+      "ticker": "086280",
+      "company": "현대글로비스",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "[단독] 휴전선 ‘드론 방어망’ 한화시스템이 맡는다…北 무인기 전파로 무력화 - 헤럴드경제",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UY3dEMXBOV0t2NXEyZWQwWm44THNWZlNxUGlISFFUWUJDQVlkSEhld2V4VVBkZTlqUFlaS3FxMzJ4c1RVLUhRUVB6aVFaekxuZy1ucVdn?oc=5",
       "source": "헤럴드경제",
@@ -857,6 +878,27 @@
       "sector": "",
       "sources": [
         "헤럴드경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[단독]한국타이어 튀르키예 담합…왓츠앱·사내 메일에 덜미 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KVTNhQTI0dXJtbFZ6cm5wdjhHRlNRSTJjeVdyMFVvSDlkbzZ1cjZJWDh1RjVGc3hCemJxbVhFNHhwYmNhUnJqU3BhZC12ekMyd1dfSlphMjBEc0QzSjB0ZWZJV3dUYXJw?oc=5",
+      "source": "자본시장뉴스",
+      "published_raw": "Thu, 24 Dec 2026 23:00:00 GMT",
+      "date": "2026-12-25",
+      "time": "08:00",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "e352a94fb9222d75",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
+      "sector": "",
+      "sources": [
+        "자본시장뉴스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -971,6 +1013,69 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "NH투자증권 \"케이피항공산업, 보잉 직수출 확대..흑자전환 전망\" - 브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBZQ3gxRU9PVXBUR2tqRS1paTRZN3lFSUpXczNXd1hiaVdBMmJRbE9lUkNVNnpmeWoweXJxY3hldEJIQQ?oc=5",
+      "source": "브레이크뉴스",
+      "published_raw": "Thu, 24 Dec 2026 22:17:00 GMT",
+      "date": "2026-12-25",
+      "time": "07:17",
+      "matched_keywords": [
+        "흑자"
+      ],
+      "news_score": 4,
+      "id": "ff82ce8080dcc948",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "브레이크뉴스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[뉴스락 단독] 금감원엔 '명확히', 투자자에겐 '깜깜이'…책무구조도 공시의 빈틈 - 뉴스락",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWGZMbE43LVRGYUpkU0xKbmxCUFUtSzN2d1QyWldrc1VmRm45UnhEYnFVeTB0Mjd0UDNpdHJCcGhtdkVGeGtPM1RBNTBvLVliVHlxOXJubUxBUFFteTU5X1ZzQndwbmxlN2tDXw?oc=5",
+      "source": "뉴스락",
+      "published_raw": "Thu, 24 Dec 2026 22:04:56 GMT",
+      "date": "2026-12-25",
+      "time": "07:04",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "61b266e76da0e67d",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "뉴스락"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "카카오뱅크 10년, 후보 42명에도 안 보이는 '포스트 윤호영' : 2인자 자리는 한투 출신이 독점 중 - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiY0U2R1pCTGl2TWZyZG5aaEdHcG52dzlpREx4VlBsNG9OOVRVdnlBSkpKb0FPV1VETDVB?oc=5",
+      "source": "Howl.link",
+      "published_raw": "Thu, 24 Dec 2026 22:00:00 GMT",
+      "date": "2026-12-25",
+      "time": "07:00",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "9f6cddeb873b89de",
+      "ticker": "323410",
+      "company": "카카오뱅크",
+      "sector": "",
+      "sources": [
+        "Howl.link"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "'하늘길 독점' 대한항공, 아시아나 합병에 4.5만원까지?[종목e슈] - 이데일리",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRjVaY1FOdTlKMkxPYWF4RjR3aVI0ZnlSMW82ZU5oUk9kQW1iMVdYNi1NeU5saWVHUG50N1RoS0dSS1hYUmo5akM0ZHNJQTNBVlE2Vk9lcXloVXdGM2ZRZzloV0FrNjgzcFprTFVpQXRqUTNKeHBiOVFKbk9nZzlZdQ?oc=5",
       "source": "이데일리",
@@ -992,17 +1097,17 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "기아, 세계 최대 디자인 박람회 단독 전시 참가 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XVUU5QldDUVFGdFh3RlF5UTFUTDhVLVJQWGE5SnJLYWlDMTJTekp3MmhXR250T1pNN2xnVUtycmFaMnhXdVlqZUFsanpxTGc1VGZvN19KaVlQWWNPYlE?oc=5",
+      "title": "팰리세이드 '세계 올해의 차' 파이널 진출, 현대차ㆍ기아 4개 부문 톱3 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0puN1c4X043T18wdnpMRkV4YXIydW5FLTB2a2pjZHhFUU9vSDBsaDhGaHVOSEJEeUltRWNJSXNOMHYzcVpra1pjb1pKN3pEaFVxYzduTWhrbDMwVm9pa3liX2N6RzBZQzlsWVhLZWNnZVZOS3d0ekZtbl83eVduaVVDUDBTWi0yaVVkUUpNSDV4VzdhNWFVWmtuZWhaQmw4VDBDUw?oc=5",
       "source": "다나와 자동차",
-      "published_raw": "Thu, 24 Dec 2026 20:50:47 GMT",
+      "published_raw": "Thu, 24 Dec 2026 20:30:52 GMT",
       "date": "2026-12-25",
-      "time": "05:50",
+      "time": "05:30",
       "matched_keywords": [
-        "단독"
+        "진출"
       ],
       "news_score": 2,
-      "id": "3e7c588afbb19d53",
+      "id": "cc4676203f3c8afe",
       "ticker": "000270",
       "company": "기아",
       "sector": "",
@@ -1038,19 +1143,40 @@
       }
     },
     {
-      "title": "팰리세이드 '세계 올해의 차' 파이널 진출, 현대차ㆍ기아 4개 부문 톱3 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDRlMWh0SlV2N1hsSXEwY2l0ZWVDaVpoU1BWeTY2bTFQY3E4bW1icEJCVzljYVlYeDN3ZE9qaS0wTWJ6VjFTNGN4SENyd1lrTmtaVnV0UUY2NjJXRm5rOG9SMjRkcDFnYWV3ZEhRWEwxVmZZNnJHc091b0dfTUlvQg?oc=5",
+      "title": "기아, 일본 PBV 시장 진출 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40N0pDRnZQN2NsNWQ2dURSY0FhclRjTkRpZUNPdmd2T1dHYWVUNk9QRVV4Q0cwQURHME9UUDh3T3VDYUtUcUxZZmhqMnpLLXVucUVXYl9yS1FMcTZzREE?oc=5",
       "source": "다나와 자동차",
-      "published_raw": "Thu, 24 Dec 2026 18:48:20 GMT",
+      "published_raw": "Thu, 24 Dec 2026 20:01:36 GMT",
       "date": "2026-12-25",
-      "time": "03:48",
+      "time": "05:01",
       "matched_keywords": [
         "진출"
       ],
       "news_score": 2,
-      "id": "43793777508dc73b",
+      "id": "32ac7ae48307503c",
       "ticker": "000270",
       "company": "기아",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "한국타이어, ‘2025 WRC 중부 유럽 랠리’ 레이싱 타이어 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yU1FwR3RyYnhLZDVPUWpsNFp4WDgzNVoySlMtQUtSUHlRUzBueEdMbVlwaDk2M3dxdHd0dFVGM0U4N2xyVkVvNzVkTDRuYzNyRV80ZzAxM0RqNWZaNF9Z?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 18:37:46 GMT",
+      "date": "2026-12-25",
+      "time": "03:37",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "cfd3d16831603e79",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
       "sector": "",
       "sources": [
         "다나와 자동차"
@@ -1122,6 +1248,48 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "한국타이어, BMW 드라이빙 센터에 12년 연속 고성능 타이어 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjA2S3pHUERRdUs1bVQxRGNaT3BvVlMyX3R1Zms2TUN4RzNzWUMtMGI5cTl0cmxUSFdEY0NrUEF5OV8ySjByejg1TkVsV2dwdXctVEtHc2w5dTYxT0Q2V0JJY3g1REhibWNMT3ZQeWg0OE9ib2Y0b0FTRXc4Q0Q4c1dQZFY?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 16:17:10 GMT",
+      "date": "2026-12-25",
+      "time": "01:17",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "ef8671c3f02494a8",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[단독] 한화생명, 애큐온캐피탈·저축은행 인수 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3OEo3Rl9MdDVOUm82UGYyQ1ZtcmNQSkNlbHlIZDNVaEZrMGg1Z3lTUVU4aVpOcVowRGk1Szk0ejNWVEh0V3pwdFdxYnFSWEcyVjdhbHRDbmwtcXJOQU41el8xY0dmeVFL?oc=5",
+      "source": "TradingView",
+      "published_raw": "Thu, 24 Dec 2026 15:41:24 GMT",
+      "date": "2026-12-25",
+      "time": "00:41",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "a7a79e39240069ea",
+      "ticker": "088350",
+      "company": "한화생명",
+      "sector": "",
+      "sources": [
+        "TradingView"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "현대차, ‘K-UAM 그랜드챌린지’ 1단계 실증 성공...국내 UAM 상용화 첫걸음 - 다나와 자동차",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSnVjQ0N3eWlEWU1BR1ZfZ0xTZFh1RmthY2J0Y1FZYjJpUUdrTE1XR2ItX0QwVUF0LWtNZE56NzBTNHc5M1hhQndSbm9TWEhyWG50bEc5Wi1wcXlqUmc?oc=5",
       "source": "다나와 자동차",
@@ -1135,6 +1303,27 @@
       "id": "faeae14ac613b5f7",
       "ticker": "005380",
       "company": "현대차",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "한국타이어, BMW 드라이빙 센터에 11년 연속 고성능 타이어 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSVIxM3pFa2hlTERhbnM2RmlTQ0M2czZtam1SbW9SMldHRE1lUVkwQjIybFB2SHNmS1NmeldRTmQ4dTNRTXFmUDJvekxBNFVJYkhoclNOY1UwN1RDaWlBTlQxcUs1TzJocHlrcHJQMzgyZHhwOTFPOHNBVi1TSEgtMGNucno?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 15:24:05 GMT",
+      "date": "2026-12-25",
+      "time": "00:24",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "636cf8d9e74d1d9e",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
       "sector": "",
       "sources": [
         "다나와 자동차"
@@ -1190,19 +1379,19 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "현대글로비스, 네덜란드 암스테르담항에 유럽 첫 단독 완성차 물류 허브 구축 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJRzEtUi1MZEdzWVdCUjZjRVVTbkE4eEUyamMzWDU3TkVzS3VxQjlueVI4WTA0UC1WcUZ2YzJvby1BWk5LNXMtbS1wWDEwMEFxS1NlNUx4dkFwYVdEbHRNOWtB?oc=5",
+      "title": "현대차 참여 ‘K-UAM 원 팀’, 인천시와 UAM 상용화 기반 마련 위한 업무협약 체결 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RRlNMNl8xX2g1WFRTdzNRNW96TWhfWjNiYl9STUJFMmZYWG5BWG5mN1oxUnFqM1pJd2hibE9DZmR4aHpsN2pLNVRnUG1MWFJlT1NHN0cxZWQzVjZVOUE?oc=5",
       "source": "다나와 자동차",
-      "published_raw": "Thu, 24 Dec 2026 14:13:15 GMT",
+      "published_raw": "Thu, 24 Dec 2026 14:17:55 GMT",
       "date": "2026-12-24",
-      "time": "23:13",
+      "time": "23:17",
       "matched_keywords": [
-        "단독"
+        "상용화"
       ],
-      "news_score": 2,
-      "id": "9e19bc1a9485b426",
-      "ticker": "086280",
-      "company": "현대글로비스",
+      "news_score": 3,
+      "id": "eb11dbd7f230dd6a",
+      "ticker": "005380",
+      "company": "현대차",
       "sector": "",
       "sources": [
         "다나와 자동차"
@@ -1222,48 +1411,6 @@
       ],
       "news_score": 2,
       "id": "3b4f0fe22d296186",
-      "ticker": "000270",
-      "company": "기아",
-      "sector": "",
-      "sources": [
-        "다나와 자동차"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "현대차그룹, 인도 진출 30주년 맞아 사회공헌 확대 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Vc3NjUkg3cXlCazQ1YzNBcXFwNEdmcGlCdFBfcVhwSkZYSGtDSEVUUVowTWw2OEh2YlhHYXZiWmliUFVqR2F0Tm5BYV8xUFhOME1MdWZTcDZIX1ppc05kN0d3?oc=5",
-      "source": "다나와 자동차",
-      "published_raw": "Thu, 24 Dec 2026 13:51:57 GMT",
-      "date": "2026-12-24",
-      "time": "22:51",
-      "matched_keywords": [
-        "진출"
-      ],
-      "news_score": 2,
-      "id": "f49afeaca2962ed0",
-      "ticker": "005380",
-      "company": "현대차",
-      "sector": "",
-      "sources": [
-        "다나와 자동차"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "기아, 전용 PBV ‘PV5’로 일본 시장 본격 진출 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tcWdkN1JkNnhLdU80VU5hMWliaGo2ZTFwOGZVM0o1OEllQ203a01Wb21SWlpHZVB3amRoNDZabnozTjdvbXV3Z18xbWN0MUpMX19rZ0hOeTI3X1JYQkE?oc=5",
-      "source": "다나와 자동차",
-      "published_raw": "Thu, 24 Dec 2026 13:44:15 GMT",
-      "date": "2026-12-24",
-      "time": "22:44",
-      "matched_keywords": [
-        "진출"
-      ],
-      "news_score": 2,
-      "id": "0f00c7ea6fd17a32",
       "ticker": "000270",
       "company": "기아",
       "sector": "",
@@ -1315,27 +1462,6 @@
       "sector": "",
       "sources": [
         "다나와 자동차"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "쏘카, 제주도·현대차 등과 손잡고 제주 자율주행 상용화 추진 - 이뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TWTlwOVJkc2I5QjV0TDVmMzBiMmtGaHJFb2dOc29XVVpzX0dZU01HdGwxUDRNTzlmYlF3NHlWN1NDWnB2dEpCOFpjbmpMb3JDY1FLNEw1emhDOWxqWm1hSlJIR1ZDYmZrWUVma1U3cXLSAXRBVV95cUxNeDFYemJ4YjdrcDBYVzZNWDNoWWJQVkVJUjN5U3hpQlEwcGJLcG5ZdF9mWVF4VzhKSmlyLWYycmdCOEp4ZnZqSlNzVGlFVG9pLVNzellkRE5BTkRxSXNva2pMQ1dzbVcteDE0X3drYm1lNmZkMw?oc=5",
-      "source": "이뉴스투데이",
-      "published_raw": "Thu, 24 Dec 2026 13:26:29 GMT",
-      "date": "2026-12-24",
-      "time": "22:26",
-      "matched_keywords": [
-        "상용화"
-      ],
-      "news_score": 3,
-      "id": "5213a6379494b2e8",
-      "ticker": "005380",
-      "company": "현대차",
-      "sector": "",
-      "sources": [
-        "이뉴스투데이"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -1453,31 +1579,6 @@
       "sector": "",
       "sources": [
         "톱스타뉴스"
-      ],
-      "signal_keywords": [
-        "단독"
-      ],
-      "signal_major_article_count": {
-        "단독": 7
-      }
-    },
-    {
-      "title": "정관장, 부산 kt 꺾고 3연패 탈출…단독 1위 탈환 - 재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmaXBKcTlVblNGVzRESkdjdjczVTFBdW9vVzAwVFVFeENaX2tyZ0NEcHdNcFNUVEIwWXZzRkxhNW9tREtnajltT194SQ?oc=5",
-      "source": "재경일보",
-      "published_raw": "Thu, 24 Dec 2026 12:36:10 GMT",
-      "date": "2026-12-24",
-      "time": "21:36",
-      "matched_keywords": [
-        "단독"
-      ],
-      "news_score": 2,
-      "id": "9e69c0662bcd692c",
-      "ticker": "030200",
-      "company": "KT",
-      "sector": "",
-      "sources": [
-        "재경일보"
       ],
       "signal_keywords": [
         "단독"
@@ -1624,31 +1725,6 @@
       "sector": "",
       "sources": [
         "점프볼"
-      ],
-      "signal_keywords": [
-        "단독"
-      ],
-      "signal_major_article_count": {
-        "단독": 7
-      }
-    },
-    {
-      "title": "[BK 리뷰] ‘신입 외인 에르난데스+신인 구민교’ 정관장, KT 꺾고 3연패 탈출 … 다시 단독 선두 - 바스켓코리아",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95WHV4Q0xxUTFZM0liRXE0cDhaRmMtSUJqaVF0TUdkU0FHVnJNUmhBU2dmM0lqOE1seF91LVB1b3J0Y1N4blFNanVCUzdWQXYzajYwbHN3cThoY0ZVQVNjTERfNzg1U3ROZGlQQXc0WU5TUQ?oc=5",
-      "source": "바스켓코리아",
-      "published_raw": "Thu, 24 Dec 2026 11:58:16 GMT",
-      "date": "2026-12-24",
-      "time": "20:58",
-      "matched_keywords": [
-        "단독"
-      ],
-      "news_score": 2,
-      "id": "8be706b04995ff2a",
-      "ticker": "030200",
-      "company": "KT",
-      "sector": "",
-      "sources": [
-        "바스켓코리아"
       ],
       "signal_keywords": [
         "단독"
@@ -1864,6 +1940,27 @@
       "id": "61242cecafba3dcb",
       "ticker": "004000",
       "company": "롯데정밀화학",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "한국타이어, 호주 신규 내구 레이스 ‘APCES’에 컨트롤 타이어 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vYXBFeGtQSHpCN192eGV6VTVBbnBXYS1uTFhIYm9hSllob2o0eDVzbDFheGlKV2dKNTdvSkhHYWVHazZhTDlOR2RlRndJc0lOT1Q5bS1McDNZSXBmY2c?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 09:08:16 GMT",
+      "date": "2026-12-24",
+      "time": "18:08",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "a8d1ac7b0350e0c9",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
       "sector": "",
       "sources": [
         "다나와 자동차"
@@ -2258,8 +2355,29 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
+    },
+    {
+      "title": "한국타이어, 2025 시즌부터 3년간 WRC 전체 클래스 레이싱 타이어 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wTUlpeUJER1k3VjlPcG5iYkNxYThWNFZjVWVXOS02a2w5NGhuTXBSRTdxckx4VThDeGdsSXk2SkM1ajdqSTdrR2NGQWU?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 08:02:21 GMT",
+      "date": "2026-12-24",
+      "time": "17:02",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "aa59ada650dc7225",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
     },
     {
       "title": "[단독] 종근당 장녀, 손자회사 주식 청산…장남 지분 앞설 실탄 채우나 - 블로터",
@@ -2392,22 +2510,22 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "유캐스트, 한화시스템과 12억9900만원 규모 차량형 기지국 송수신기 공급계약 - 디지털투데이",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SS1pqZFNMemprVEZ2bko0dHpyVXBhcDItZlhoN0EtbnJCUjRXRGc5STlqZUpWWnY2RG8yR1Q5cmkwY0R6SWI3aXJKMEVHbUltMi1jcTFNak9aUnJtWW1KVEg1QVllTmtJbHdEYTliWlBleGhTdTlTVGM1NA?oc=5",
-      "source": "디지털투데이",
-      "published_raw": "Thu, 24 Dec 2026 07:56:03 GMT",
+      "title": "현대차그룹, 인도 진출 30주년 맞아 사회공헌 확대 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TQk4xVUVzYzI2ZEJMLTdvbTlnOXVDandsekJ1MVMxbkFVNGd6UW55a3BXYy1IcDRpRnBVRGRCWmcyX2w5b09naTRFQW8?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 07:57:09 GMT",
       "date": "2026-12-24",
-      "time": "16:56",
+      "time": "16:57",
       "matched_keywords": [
-        "공급계약"
+        "진출"
       ],
-      "news_score": 3,
-      "id": "9501ab1ed8ecbdb5",
-      "ticker": "272210",
-      "company": "한화시스템",
+      "news_score": 2,
+      "id": "2ef8e5ddb80123d9",
+      "ticker": "005380",
+      "company": "현대차",
       "sector": "",
       "sources": [
-        "디지털투데이"
+        "다나와 자동차"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -2513,6 +2631,27 @@
       "sector": "",
       "sources": [
         "뉴스웨이"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "한국타이어, 2025 WRC ‘파라과이 랠리’ 후원... 레이싱용 독점 공급 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTQ3B1N3oxM0h6a1o5TjZBWG5HUnNDSG9ZMmdxZUNYV0ZOUF95eVpLT3lIR1Y4NHR5RFEyaFJsWHVuX1hPYXRpekFlM3ZCdUgyNy1meTE2UnlGV1pqYkJIUkRB?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 07:44:20 GMT",
+      "date": "2026-12-24",
+      "time": "16:44",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "dd46ee981f46fa4e",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -2669,31 +2808,6 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "프로농구 현대모비스 김건하, 몽골리그 진출…바가나에 임대 이적 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RVZCMnd6TjYwYV9LZ3ZDUEZpdjh1dmZhWEFraWQwSlhEcEVRNDFpdkw4TjJXMkJlUVlGMlNCVTdvWUJldENCdG0tMWdKZWYzX0VicFIwQjJ0QQ?oc=5",
-      "source": "뉴스1",
-      "published_raw": "Thu, 24 Dec 2026 07:12:41 GMT",
-      "date": "2026-12-24",
-      "time": "16:12",
-      "matched_keywords": [
-        "진출"
-      ],
-      "news_score": 2,
-      "id": "9c54d246a97960dd",
-      "ticker": "012330",
-      "company": "현대모비스",
-      "sector": "",
-      "sources": [
-        "뉴스1"
-      ],
-      "signal_keywords": [
-        "진출"
-      ],
-      "signal_major_article_count": {
-        "진출": 4
-      }
-    },
-    {
       "title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약 - 이데일리",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZqTmhEeUNKYndTbTFPQmw3dVF0QWZuSXl0YzRoX090M0NXdE5uVWlQM0VGYll3RmhPYmRLVW1YbHllZWc0clFwalhPdzRLelNIbUl0eTJIUElhRGxPS0YwbklVZTlLWjZfV2VWLWstal9zSTZOY1o0U1h2YkJUWg?oc=5",
       "source": "이데일리",
@@ -2820,6 +2934,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "[단독] 이번엔 음원·영상…삼양식품, 미국서 ‘불닭’ IP 철통 방어 - 인사이트코리아",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94WEdHOGp0Y2tvN3hSbTlJS3dycE1Qc181RnNXSmI5dVpoRWJDZGF5U1dXclhnYmZDeHpFV2J6OUQ3bDNBZ0cxcEsxc1lEYWsxdE1EZHRzdkJ0REFsVDNHLXM2U0xpazVNckY5UDFxbjYtLVnSAXdBVV95cUxQdVlndHFHRFZscUw2b0pCUHJoS1J2eWdQaVI2UkJDQ1ZVLXVLTDIxSm4yOHV1SDZKRm4zUmJQSTJ2cDJQUGF0OFp0V21NMW5Cd0pLNllFV2daaTNuZ1I3RHI2UVl0TUJ6OU5YdmU5RUNQVkttY1Nvbw?oc=5",
+      "source": "인사이트코리아",
+      "published_raw": "Thu, 24 Dec 2026 06:58:01 GMT",
+      "date": "2026-12-24",
+      "time": "15:58",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "363b0e35a5a5f229",
+      "ticker": "003230",
+      "company": "삼양식품",
+      "sector": "",
+      "sources": [
+        "인사이트코리아"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "[단독] 로젠·포스코DX 전산 구축계약 종료…21억 손배소송은 취하 - 뉴스1",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rbE5TUDZKQkRfaFR4T0g3a0ZRQkFrdUEtbXlBbWgxM0czY1BCdzBvVjhicC1aMHcyYzlqUU9SNTJGYjRaLUFyMk9jaXhYNVg2Q1ZDUGZ2WFJXTzhI?oc=5",
       "source": "뉴스1",
@@ -2862,7 +2997,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -2954,7 +3089,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -2979,7 +3114,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -3067,7 +3202,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -3159,7 +3294,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -3272,7 +3407,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -3297,7 +3432,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -3322,29 +3457,29 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "필에너지, 삼성SDI와 998억 원 설비 공급계약 공개…미국서 2차전지 조립설비 공급 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nNVBnZjBsY1B5LXA3Rncxa3BfUEhJRTNWNHFlZzAxZ0hLOHUwUFpJMUJ6T1hGWXpTVU5PS3pjMmRrUEVBREZXLWVIVnpsQTdtdHA3ZDNEVk0wdlhhLUE1bmd1V2VjVEhxQkhKTw?oc=5",
-      "source": "파이낸스투데이",
-      "published_raw": "Thu, 24 Dec 2026 05:24:33 GMT",
+      "title": "삼성SDI, 2조 원대 미국 ESS 시장 진출... 전기차 배터리 라인 LFP 전환 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwalFXZG9KY1oxZ2QzS2tlQzFwczNPTTlYUHNzVHdQMUpLTk1UU19XNVUySDUwdnhfVEFfN3hSNW9OUHdTMEppM2NJOUhxdHRJbVlnTVBWNlZDeWRMWkRtVmZR?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 05:28:17 GMT",
       "date": "2026-12-24",
-      "time": "14:24",
+      "time": "14:28",
       "matched_keywords": [
-        "공급계약"
+        "진출"
       ],
-      "news_score": 3,
-      "id": "c2a2b0c00769f28f",
+      "news_score": 2,
+      "id": "d6080812c4a7a9a4",
       "ticker": "006400",
       "company": "삼성SDI",
       "sector": "",
       "sources": [
-        "파이낸스투데이"
+        "다나와 자동차"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
     },
     {
       "title": "GS건설 수주 1.4025조원, 매출 대비 11.26% - 데일리인베스트",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvekNoQTR0RFNaSk8zZTAzNjFmZWw2ajF0MWN4RkQxMFpacjJDRFZFQjBoaFN2dHpaVjExYXY5dkQ1YW56YU5kdExVNVl4SHRCRmEwY0xlSGpHdHM2aWNJMXpRdjJ0N3ItNmpZ0gFvQVVfeXFMUEo2a3VWWDZadGxZbko3R1E0a0t5SWxkYTY3YlBhd2JjMFBvSkFnMHVDUWp6TDVwRGp3bVJjSVhLVENrQ3dPQlJZemVLQ1ZUNEgzOE5JVmNHSmVXRV95clRVUGNTR2xVLXhOWEg0WkYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80bUJoRDJKaWVwNmVlSjZUa0RTY0M3Ulk2ZDVWQ3Y2SGx6VWZuTlNkQWpqek1HTFAtUXd0NEZuWktDS3dUMU1vR0NQaHZGVUJocVBvQ1ZkaHl4QXVDSVdOT1VOaGpaM1FJQThTONIBb0FVX3lxTFBKNmt1Vlg2WnRsWW5KN0dRNGtLeUlsZGE2N2JQYXdiYzBQb0pBZzB1Q1Fqekw1cERqd21SY0lYS1RDa0N3T0JSWXplS0NWVDRIMzhOSVZjR0plV0VfeXJUVVBjU0dsVS14TlhINFpGMA?oc=5",
       "source": "데일리인베스트",
       "published_raw": "Thu, 24 Dec 2026 05:20:49 GMT",
       "date": "2026-12-24",
@@ -3353,7 +3488,7 @@
         "수주"
       ],
       "news_score": 3,
-      "id": "92aaaf4c5a03cb5e",
+      "id": "250d4e4239a838dc",
       "ticker": "078930",
       "company": "GS",
       "sector": "",
@@ -3511,7 +3646,7 @@
         "진출"
       ],
       "signal_major_article_count": {
-        "진출": 4
+        "진출": 3
       }
     },
     {
@@ -3622,27 +3757,6 @@
       "signal_major_article_count": {
         "수주": 6
       }
-    },
-    {
-      "title": "KCC모터스, 찾아가는 시승 서비스 ‘Honda Easy Go’ 단독 운영 - 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84amFZdzRrdFVLcDZSb21xeFRhVW9oSVA4ZWtoc1l2dHgtN2xTcU1aeEhsWkVoWE1sbkRfaGtYRUVTalpRa0ZKZU5WZlQ?oc=5",
-      "source": "다나와 자동차",
-      "published_raw": "Thu, 24 Dec 2026 04:32:33 GMT",
-      "date": "2026-12-24",
-      "time": "13:32",
-      "matched_keywords": [
-        "단독"
-      ],
-      "news_score": 2,
-      "id": "742655fe7825e0f9",
-      "ticker": "002380",
-      "company": "KCC",
-      "sector": "",
-      "sources": [
-        "다나와 자동차"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
     },
     {
       "title": "IAA 모빌리티 2023 - 현대 모비스, 전동화 필두로 올해 유럽 수주 2배 목표! - 다나와 자동차",
@@ -3834,7 +3948,7 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "LS일렉트릭, 블룸에너지 타고 질주 ... 누적 수주 5억弗 돌파 - 매일경제",
+      "title": "LS일렉, 블룸에너지 손잡고 美시장 질주…누적수주 5억달러 돌파 - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VdGhJMDJ0RERwbVZRQ2dmaHZiR0V3dkVjWGNjWFJKRmRvd0I0Z0lWUzlYXy0wUnhGSDVnVVprWGdZUmFWZ2l4VUxUdnJONDNtelBzYkJR?oc=5",
       "source": "매일경제",
       "published_raw": "Thu, 24 Dec 2026 03:30:24 GMT",
@@ -3844,7 +3958,7 @@
         "수주"
       ],
       "news_score": 3,
-      "id": "65459e71986848f3",
+      "id": "8f932fe687f45010",
       "ticker": "006260",
       "company": "LS",
       "sector": "",
@@ -4075,28 +4189,6 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "[특징주] 제이티, SK하이닉스와 46억8000만 원 공급계약…삼성전자 이어 잇단 수주 - 뉴스티앤티",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xS0c2U1hpLTQ0dEtVb3JoU29KVmNJcEFwZS13Y0lLNEVXYlM1TVFIN3p3LWY3YVpzV2RNWXhnZ09fX21mQVFVUHN2NExUUWl0VTRVWG5Xem9JcmdlVTgteEQ1OXBSTkZuQnc?oc=5",
-      "source": "뉴스티앤티",
-      "published_raw": "Thu, 24 Dec 2026 02:40:59 GMT",
-      "date": "2026-12-24",
-      "time": "11:40",
-      "matched_keywords": [
-        "수주",
-        "공급계약"
-      ],
-      "news_score": 6,
-      "id": "eb07d9f176794513",
-      "ticker": "034730",
-      "company": "SK",
-      "sector": "",
-      "sources": [
-        "뉴스티앤티"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
       "title": "日 이스즈, 국내 상용차 시장 진출..현대차 마이티에 ‘도전장’ - 다나와 자동차",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tMDhUMTZoTi1wazRSRnl1VUlQRm1yRVhjdm15MklzUjI5TkY5UF9ncmxXb0ZOdndoNW1hR2pHNTFhTjFpN2JaY2NIRTNIVERWZDF1bllpM0t1eUY1MlE?oc=5",
       "source": "다나와 자동차",
@@ -4134,6 +4226,27 @@
       "sector": "",
       "sources": [
         "한국섬유신문"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "삼성 SDI, BMW, 솔리드파워 3사 협력... 전고체 배터리 상용화 박차 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxUzc0NjFYaHZ2Z3RpSWFtQzU1VDN5LXR6U2EwNnQtTW05R21DemN2b1otY1FoaElvbjlFbVhYQWN0Rk9LOHZsbFp0Z0o2UXFKVk9iQUxrS1RBMXh6d013MGh3?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Thu, 24 Dec 2026 02:36:15 GMT",
+      "date": "2026-12-24",
+      "time": "11:36",
+      "matched_keywords": [
+        "상용화"
+      ],
+      "news_score": 3,
+      "id": "2ef563adfd8ce726",
+      "ticker": "006400",
+      "company": "삼성SDI",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -4424,6 +4537,31 @@
       }
     },
     {
+      "title": "유안타증권 \"삼성E&A 올해 수주 목표 19조 무난히 달성, 내년 20조 육박\" - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fdXdZaG5maEl0ZWNRdG5NQ2kwdUZwRzVZUWZuZDFOUF9rU053S284X2N5RUhxdUJnRDBkUUNucGRHM2NxTFplQzItLWk5OGNPRXYycy14RE0zV1laTXhyZHdWb0hhbFN4VTRrV21hdVNCNkU?oc=5",
+      "source": "비즈니스포스트",
+      "published_raw": "Thu, 24 Dec 2026 01:51:46 GMT",
+      "date": "2026-12-24",
+      "time": "10:51",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "b79e69ae6f9d96bc",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "비즈니스포스트"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
       "title": "[단독]LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다 - 아시아경제",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kSkxhcDg4UVh6UDNlRG1IVXgwZUthemk3U0pmcmQwc1YxdHBQUmVhc1lyQ3RabkFCNHlydEx3QnRyckUxYml6Snhfc0N6MUhjMW03VnZ6d1V2YmppQkY0MQ?oc=5",
       "source": "아시아경제",
@@ -4608,6 +4746,56 @@
       }
     },
     {
+      "title": "삼성E&A, 연간 수주 가이던스 달성...내년 수주 20조 전망 - 알파경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Hejhfa1A3RFA1QWJ0ckZ2WThZUFV6amxuZGlSNFhGVjNmUDByNzREcEQ1SDAyMk1oeTdzRGtKUU9EOFJSMUJaaVR0TUEzRld0MHRrYko1blMtSWxzQ2wxNHVyVFZQZV9pdEpzbDNn?oc=5",
+      "source": "알파경제",
+      "published_raw": "Thu, 24 Dec 2026 01:04:41 GMT",
+      "date": "2026-12-24",
+      "time": "10:04",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "8857e50dfcb9be77",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "알파경제"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
+      "title": "삼성E&A, 수주·주주환원 확대 기대…추가 리레이팅 가능-유안타 - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ycXFtLTctT3hZcnNPdXFtNFhFUDNzNVZQUEpuLVgzN2VWckJwOHpBT3VyZFVvSjlwZTlIV2VhVFV0R0VFYTZjS2ZZaTBXNENQc1REUHJHNEh1Nl82Q0MzWTRJODRqZDVVdmhWQW9ZUzJyZGQ1Qnc?oc=5",
+      "source": "인포스탁데일리",
+      "published_raw": "Thu, 24 Dec 2026 01:00:40 GMT",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "4b394b50599ae781",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "인포스탁데일리"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
       "title": "LG에너지솔루션, GM과의 합작 공장 ‘단독 인수’…미국 미시간 배터리 공장 3조 원에 확보 - 다나와 자동차",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BVkFJQVpiWTZiOWlwZ3p6cXp2ektqQ0J4WjZEelJnS0lya1RIWmc1VjI4WDhKN2VOS25rRVFaWjhzbEFmX2J0MWczMVo?oc=5",
       "source": "다나와 자동차",
@@ -4671,7 +4859,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -4696,7 +4884,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -4721,7 +4909,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -4892,25 +5080,104 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "네오팜 더마비, CJ온스타일서 ‘제로이치’ 단독 기획세트 판매 - 푸드투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uWU9BOWtSZy1ETXRNSkVoS0wtbkRTdjZzLWRhZTdobHFIc25NajdIdG5wNGh1dkJ6MkpzTU1nYTBQNFdseGpBRkJETWE0ZVNXQVFqbzNMazBJZFJ3bndVdG5Cc2JHUQ?oc=5",
-      "source": "푸드투데이",
-      "published_raw": "Wed, 23 Dec 2026 23:52:53 GMT",
+      "title": "\"삼성E&A, 실적·수주 가이던스 무난히 달성할듯\"-유안타 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45NVhkRXJ5aU9yM0FKRFFIYVdyem1Ram1qSmJCSzhBRTR5TXl4dDBvTnpOTjluLWhjY1hqY0VNTkxGRjFiUXlSeDZvdzBMclY4bGxGX0k0cGdScG91MG9OWXRJWXBQblhV0gFuQVVfeXFMTkM1NzVNVjFlMEhZMERoa25WTW8zQ1ZJNG1pQUpya3NVVEFyLW1XdlJfSGwwMzFOMF9nandEMHRDZ3AwUU5YUzlGc0Nha3VneXJ6bDdsV0M2S3A0NzNEUWdSX0djQ212cjktVU85RUE?oc=5",
+      "source": "머니투데이",
+      "published_raw": "Wed, 23 Dec 2026 23:53:40 GMT",
       "date": "2026-12-24",
-      "time": "08:52",
+      "time": "08:53",
       "matched_keywords": [
-        "단독"
+        "수주"
       ],
-      "news_score": 2,
-      "id": "e57fd38c1c5726cf",
-      "ticker": "001040",
-      "company": "CJ",
+      "news_score": 3,
+      "id": "06f54d5eb04f3518",
+      "ticker": "028050",
+      "company": "삼성E&A",
       "sector": "",
       "sources": [
-        "푸드투데이"
+        "머니투데이"
       ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
+      "title": "[모닝 리포트] \"삼성E&A, 가이던스 달성은 무난…승부는 내년 수주\" - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nMS13dzdRcEN4ZlphSlNOVDduenNiVTFyNWlhUldCbnhHYTZxcWh4N29RS1RqNFFGRzVwQUpzWURNeVpkZm1KVHFVSUpfcUFsWVo5amtzdV9xOHc0?oc=5",
+      "source": "뉴스핌",
+      "published_raw": "Wed, 23 Dec 2026 23:42:00 GMT",
+      "date": "2026-12-24",
+      "time": "08:42",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "2ef7ec41a0b4e7c6",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "뉴스핌"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
+      "title": "삼성E&A, 올해 수주 목표 달성 무난…내년 상반기 주목-유안타證 - PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52SXVTTk5OSDJzU0lmMldkWnBnNW1rVjhjeHNHTzY2ODdvWnhQVHhDQWJ2R1VpZmR5V3pEU01rOGJBTHNaMWlVQ1RvcEROSW9fbk45Z2NyVF9pRTYwYWQ2cWc4RmhDQQ?oc=5",
+      "source": "PRESS9",
+      "published_raw": "Wed, 23 Dec 2026 23:39:53 GMT",
+      "date": "2026-12-24",
+      "time": "08:39",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "46141d04b3f62046",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "PRESS9"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
+      "title": "[리포트 브리핑]삼성E&A, '가이던스 달성은 무난! 다음은 2027년 수주!' 목표가 85,000원 - 유안타증권 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80azd3Sm1wZEE3V2lCOWN5c3JjSFJFOGJjSndDLUowMzAxTVV3ZWNEaENNNUZOUmVlT2U2dUt6T1J5YnJJUnRJR21HcDluOWgtUzFjcHdzcjBKRjJC?oc=5",
+      "source": "뉴스핌",
+      "published_raw": "Wed, 23 Dec 2026 23:35:00 GMT",
+      "date": "2026-12-24",
+      "time": "08:35",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "a7564928bf235ff2",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "뉴스핌"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
     },
     {
       "title": "삼성물산, 목동한신청구 리모델링 현설 단독 참석…수의계약 가능성 커져 - 녹색경제신문",
@@ -5005,25 +5272,29 @@
       }
     },
     {
-      "title": "[生기업TALK] 年매출 5조 청신호…글로벌 진출 안착 ‘코웨이’ - 시사캐스트",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xbVdLVXAxRDdCTHdqSHlDVnRQaXI0YjhLdWdfWl9Lek1zbUhFYjBoYmtGSGlZV0Y0VGFRTlRqOFpydDRPSkpKNFo5cEw1eFJLaHVWM0ozcG85OEpnX3hyQTFNbXVMdmw5?oc=5",
-      "source": "시사캐스트",
-      "published_raw": "Wed, 23 Dec 2026 23:10:00 GMT",
+      "title": "유안타證 \"삼성E&A, 올해 목표 달성 무난…승부처는 내년 상반기 수주\" - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mYmVZQnNFTXRVeGc1bEdfTjVhSE5DdkJEN3BHaEpYWVVLTXk4TDJKMkJNOU5ZTkRmWmZmbFFGYWEyUGFTNzJRVnNlVmp4aTJlbTJaMQ?oc=5",
+      "source": "이투데이",
+      "published_raw": "Wed, 23 Dec 2026 23:13:00 GMT",
       "date": "2026-12-24",
-      "time": "08:10",
+      "time": "08:13",
       "matched_keywords": [
-        "진출"
+        "수주"
       ],
-      "news_score": 2,
-      "id": "140ab098e092c0cf",
-      "ticker": "021240",
-      "company": "코웨이",
+      "news_score": 3,
+      "id": "1925de9cb6b99c1a",
+      "ticker": "028050",
+      "company": "삼성E&A",
       "sector": "",
       "sources": [
-        "시사캐스트"
+        "이투데이"
       ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
     },
     {
       "title": "성일하이텍, 삼성물산에 '상권 해지' 79억…공시엔 '독점 판매' 그대로 - 딜사이트",
@@ -5287,7 +5558,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -5412,6 +5683,27 @@
       "sector": "",
       "sources": [
         "동아일보"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "한국타이어, FIA와 글로벌 파트너십 체결...FIA 주관 7대 월드 챔피언십 독점 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WWFIyeUI4WXVRWU05WDQxYlNIX1hUZ3FQSFcybWxmZlpLOXFpRldrdTNuRUpGLU4wcFc5TC1OdnUybXlQWWNqR09xdTY?oc=5",
+      "source": "다나와 자동차",
+      "published_raw": "Wed, 23 Dec 2026 15:11:15 GMT",
+      "date": "2026-12-24",
+      "time": "00:11",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "e79e01270e243a21",
+      "ticker": "161390",
+      "company": "한국타이어앤테크놀로지",
+      "sector": "",
+      "sources": [
+        "다나와 자동차"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -5543,7 +5835,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -5589,6 +5881,28 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "NH투자증권 \"피스피스스튜디오, 중국 직진출로 내년 흑자전환 전망\" - 브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WdXJMZjlkckU4YWlLREViLXJ4X3pSbHU1RWx1VTg3NFBBTUpodUtCelplYVk3U2JkTnRrbjAwN3J5cXBQVmZlSQ?oc=5",
+      "source": "브레이크뉴스",
+      "published_raw": "Wed, 23 Dec 2026 09:53:00 GMT",
+      "date": "2026-12-23",
+      "time": "18:53",
+      "matched_keywords": [
+        "흑자",
+        "진출"
+      ],
+      "news_score": 6,
+      "id": "20cbe1d88e538aa4",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "브레이크뉴스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "두산에너빌리티, 제주 한동·평대 해상풍력 6195억원 수주 - 기계설비신문",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtaWVwVU1PZVJHdDlxQU5oR2haUlU0V2hmaHdNRC1GOEJNcElqSUJpS0Q3WVB2YVlENi1zdEVTSzQxN2VmSEVGa2tHaFJ1QzB6VWlWZ25PaldKVmtMSnl3NVJGRlhwMER3ZXR5Rw?oc=5",
       "source": "기계설비신문",
@@ -5611,7 +5925,7 @@
     },
     {
       "title": "유한양행, ‘비컴플 런’에 야광팔찌 더한 기획 제품 출시…CU 단독 판매 - 퍼블릭뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13Qzh4NjZmT1FYR09zTUlrM0lVcWZIMXNCNFAzOGtEUzhBVXdNTkMyOTRGMTluY1RJZWFkSllsd0UxUzVaNVNGUEFIaXhmMXIyT19tOVJJbG54ajJ2QUJjcXpGUnRENFZSRGlj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wYlBxbVpTTjlNMFBIMFVsNDVSMjlOeWNXWnRCa0VxT1FHeXRsTExERUI4ZjV4Z0FlUHpDVEk5c2lKOXdEZnJSOTNBc0pOZGZCclJpeFJMZ0stbWRZT01JRjZVZ0tiZTVMdFE?oc=5",
       "source": "퍼블릭뉴스통신",
       "published_raw": "Wed, 23 Dec 2026 09:03:25 GMT",
       "date": "2026-12-23",
@@ -5620,7 +5934,7 @@
         "단독"
       ],
       "news_score": 2,
-      "id": "46423d253bc8ae97",
+      "id": "8ee6492b706e1552",
       "ticker": "000100",
       "company": "유한양행",
       "sector": "",
@@ -5937,7 +6251,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -5963,7 +6277,7 @@
     },
     {
       "title": "두산에너빌리티 수주 6195억원, 매출 대비 3.6% - 데일리인베스트",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ySGZVQUNjODVVNlNibnh5UUZZREEzcjR0WlR0OUVfNHJJT05Xam43dTR6ZWxiWDZtd1AxSzNwenJKbEx5WXVJUGR1ak8ybVVuU3ZKWFN4eUhWTC1fUDFTcTlyNnNnWXNZSzdn0gFvQVVfeXFMTndVdGE3RWhfSm10MU15V3lEZXphUG1FeDNKbE9FbHdxYUxpLWRJMXY4UEMxUFpQcER3RkJNb19UX0ZLRndHZ2h2RjBtX3otVnBXbDBmd3BzNU5vSHRYSDJVSjlNMlotN19yMVV1Vmtn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mdkZ4OGc4UHBwc1lBWktLTHl3N3JKdGxuaWhkRnAza2JpOXFVY2FzU2pjbGlYcEFlemxJWTU2UUtCMDFmSkxYUTJXYzBVM0lLc3lRT0txZURaekdrcVk2VWpLSGJHcjJRS2hqRNIBb0FVX3lxTE53VXRhN0VoX0ptdDFNeVd5RGV6YVBtRXgzSmxPRWx3cWFMaS1kSTF2OFBDMVBaUHBEd0ZCTW9fVF9GS0Z3R2dodkYwbV96LVZwV2wwZndwczVOb0h0WEgyVUo5TTJaLTdfcjFVdVZrZw?oc=5",
       "source": "데일리인베스트",
       "published_raw": "Wed, 23 Dec 2026 08:05:02 GMT",
       "date": "2026-12-23",
@@ -5972,7 +6286,7 @@
         "수주"
       ],
       "news_score": 3,
-      "id": "1358068a803f92c0",
+      "id": "976363107b5ab7c5",
       "ticker": "034020",
       "company": "두산에너빌리티",
       "sector": "",
@@ -6020,6 +6334,27 @@
       "sector": "",
       "sources": [
         "한국면세뉴스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[증시다트] 삼성SDI, 보상금 효과 걷어내면…ESS가 흑자 이어갈까 - :: 위즈경제 ::",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50N0RHNHZTUmNjM2ZXdkRUQ2RHOWllck1jRXA4RmlwWC1CWUxRdUdTbGxWcUtLWkJUekxETHF6MWtYMWxiZVA2TVdPWi1sWFRDY1lxdA?oc=5",
+      "source": ":: 위즈경제 ::",
+      "published_raw": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "date": "2026-12-23",
+      "time": "17:00",
+      "matched_keywords": [
+        "흑자"
+      ],
+      "news_score": 4,
+      "id": "949c4863d24f8d64",
+      "ticker": "006400",
+      "company": "삼성SDI",
+      "sector": "",
+      "sources": [
+        ":: 위즈경제 ::"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -6182,6 +6517,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "두산퓨얼셀 수익성 발목잡는 연료전지 품질 문제, 이두순 북미 수주 확보했지만 자금 부담도 커져 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CQXVfdmNNMl9US1dzSHVObEJVMGRaLUE4NEppV3ZxXzRMdGJmaXVmdm9EMWt3c0lvOGRiUDY2d0pGdkVYanNWX1d6VzR0bjhxLVpRYXBQSnNLOE1ETUo5bDRjTTgzQnpYdE4yY1RmM2Y2S0E?oc=5",
+      "source": "비즈니스포스트",
+      "published_raw": "Wed, 23 Dec 2026 07:43:53 GMT",
+      "date": "2026-12-23",
+      "time": "16:43",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "113371fd81104a4f",
+      "ticker": "000150",
+      "company": "두산",
+      "sector": "",
+      "sources": [
+        "비즈니스포스트"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "두산에너빌리티, 6195억 제주 해상풍력 수주…공공주도 1호 사업 [공시pick] - 조세일보",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlTTRJXzNJeFo5bWNEUnJvTERBM0FjTUJKUlN5czZQSkNUUm9nNWMwblZQTUQ5OTdMR2I1VWZadTlYN1Z4ZWg3NElMTDVMSk9EVFpGcnR4Q2dORGowbGZN?oc=5",
       "source": "조세일보",
@@ -6245,6 +6601,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "두산에너빌리티, 6195억 규모 한동평대해상풍력 발전소 구매·시공 수주 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zdFdHUVJoU0lOUkJIcEItdHRGaERHdHp6eFBqd3p1Z2pvdm9jTnBPTmdEOEo3a1J1ZnNrdjBteVB6QW1tWVlXdmFlUzltVGItQ3F6QTdiZk5nakM4azJZaNIBeEFVX3lxTE1BZk5GdVh2anFVRHhVWDNlcGtmUFB2Z2pFdDlwVFJZNXRyMlZlTTFmaW1rQmtJeW44UThDcGtrakt1a044Nl95ZENmTXZha0VQT05ONndtUVFjNG5VcXJuR1ZhaWlvWFFmQ0NZT1dlUnZFOVpORnFsVQ?oc=5",
+      "source": "뉴시스",
+      "published_raw": "Wed, 23 Dec 2026 07:41:34 GMT",
+      "date": "2026-12-23",
+      "time": "16:41",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "fe514e4cf7de8ef6",
+      "ticker": "034020",
+      "company": "두산에너빌리티",
+      "sector": "",
+      "sources": [
+        "뉴시스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "계룡건설산업, 삼성전자와 3958억원 공사 수주 - www.numbers.co.kr",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RnJDZy15MWl5c3NWSjNfR3ItdzBzcm00dzlYSS10eUFsUFp2Uk9WR0syTzM5eW5hNEFqYWpkTDRFYXFjSFI3TUNLRWF6TDhyei0zWWRSelprVWFBdWF3VXV4NmQ3S3NkSEdj?oc=5",
       "source": "www.numbers.co.kr",
@@ -6261,6 +6638,27 @@
       "sector": "",
       "sources": [
         "www.numbers.co.kr"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "DB손보, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원 - 인더스트리뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KM0pnMVlJazZIa3VIZW5QSllCWFQ5cnBILVl2eUtpVlZ6MjFDMFgyQV9zaWJsY01yRUpodUJVc19aZF9aOGI5V1Yxb2tfZWhPa0FNMThmc2dsX1VtSzJOZXphNmE0RTBYbUxxLUM0MDFDUQ?oc=5",
+      "source": "인더스트리뉴스",
+      "published_raw": "Wed, 23 Dec 2026 07:29:36 GMT",
+      "date": "2026-12-23",
+      "time": "16:29",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "5fe38d55c0daa89a",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "인더스트리뉴스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -6417,6 +6815,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "LG유플러스, 차량용 AI 시장 진출… KGM 신형 렉스턴에 첫 탑재 - 비즈트리뷴",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGZlJ6bDdEY3p5QzcyRVlqcFpCZkpDYXRXSlMxblF2Uy1JY0dfR2hjR0xBb2h3ODA2Y0dETTh0eUw4N3BMR0hmQzVoQ3JzeGVBNUl4c1J5ek9Cd0l5ZGpTWWNIckVtUE9iZm1xNF8wSFQ?oc=5",
+      "source": "비즈트리뷴",
+      "published_raw": "Wed, 23 Dec 2026 07:15:45 GMT",
+      "date": "2026-12-23",
+      "time": "16:15",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "c86586cf96289b94",
+      "ticker": "032640",
+      "company": "LG유플러스",
+      "sector": "",
+      "sources": [
+        "비즈트리뷴"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "[단독] 한화솔루션 여수공장, 대기오염물질 자가측정 의무 또 위반해 과태료 - 일요신문",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQnQtYnk4MEhPemZRR2dXVTRWSTA5ald3d0tvLURjc09ubVBaN2wybWVMbjZoSENoa3o4d3ZIbWtnb0IzT2hmcGtIcFI3S09qR0xneFpLeUFTVHFRUWl1V2VZVUgxdw?oc=5",
       "source": "일요신문",
@@ -6454,48 +6873,6 @@
       "sector": "",
       "sources": [
         "토요경제"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "한화시스템, 1653억원 규모 레이저 대공무기 ‘천광’ 추가 양산 수주 - 직썰",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xbGVVZjJfWkVmUWh5V3E1SFVnY29QenNwR2JVRDViVlN5N3NpekItbF82RV9iSk9acWZ1UTJoazRtN3VTWThVU2tCSU9wU1oyelY3Mm1lMmUyazhQN29yZVdibndIcHg50gFsQVVfeXFMT05aUDNfQVdDN2pMNzNlTXZpeEhPZzJEYWh4aEQyVW50SjlPTDdYYXVOejhzSFgyM2xGWjJTMk90MGJXanhEZTFpWFo2ZzRqc19nUUNWNmh0U2JQX3YzcU93VUI3YjNTdlJCaTZ6?oc=5",
-      "source": "직썰",
-      "published_raw": "Wed, 23 Dec 2026 07:00:19 GMT",
-      "date": "2026-12-23",
-      "time": "16:00",
-      "matched_keywords": [
-        "수주"
-      ],
-      "news_score": 3,
-      "id": "a9af10cfe527911d",
-      "ticker": "272210",
-      "company": "한화시스템",
-      "sector": "",
-      "sources": [
-        "직썰"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "[유통 레이더] CGV·CJ온스타일·코웨이, 고객 접점 확대… 단독 콘텐츠·테이블웨어·웹어워드 대상 - 더밸류뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aU3RnOVpMamFFX2p0eWFrQWxIak9qS0FBa084ZS1JM1FPdGJTLVk3Rm9sS2hDVXdkOHBnM19CbUF1TzVubmJuZzR6b0ctU0k1aFM0eg?oc=5",
-      "source": "더밸류뉴스",
-      "published_raw": "Wed, 23 Dec 2026 06:56:45 GMT",
-      "date": "2026-12-23",
-      "time": "15:56",
-      "matched_keywords": [
-        "단독"
-      ],
-      "news_score": 2,
-      "id": "733312e00ab5b469",
-      "ticker": "021240",
-      "company": "코웨이",
-      "sector": "",
-      "sources": [
-        "더밸류뉴스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -6700,6 +7077,27 @@
         "공급계약"
       ],
       "news_score": 3,
+      "id": "b9f9f7f71a4aa1bf",
+      "ticker": "373220",
+      "company": "LG에너지솔루션",
+      "sector": "",
+      "sources": [
+        "잡포스트"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "엘앤에프 6만8900원, LG에너지솔루션과 LFP 양극재 공급계약 - 잡포스트",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00QWZHaXZsNTNUWlgtVnl5Wm8yS3R1cmxSaVhOd0gxal9tWnkxZHBrQnNpSFRLb0tTV1hDekU1djZPbW1UVmhMNE56ZkFaT2dCWGg0dEhud1JfTWhYanJ2Qm9zSDZtczlSRmx3NEln0gFyQVVfeXFMTTZwU2RMLU9mWF9Jb3Q0VEstbmhzXzdHeDljbmJ5TGJHYmdBRklBWE5Jc2ZTY3dIWDVINzE0bzVNZ3J4STctckkwc0tPaE5ybkJkbTA2NktfY25veVJNQW1kNVppSms5NEdYdXpEd1ZnME53?oc=5",
+      "source": "잡포스트",
+      "published_raw": "Wed, 23 Dec 2026 06:06:46 GMT",
+      "date": "2026-12-23",
+      "time": "15:06",
+      "matched_keywords": [
+        "공급계약"
+      ],
+      "news_score": 3,
       "id": "05b35c81e23b3f6b",
       "ticker": "066970",
       "company": "엘앤에프",
@@ -6769,6 +7167,27 @@
       "sector": "",
       "sources": [
         "디지털투데이"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "DB손보·코트라, 해외 진출 중소기업 5곳 기술분쟁 소송보험료 전액 지원 - NSP통신",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjbFVTSjRBUnhERGpnRVE2SzcxOS1lcnFITjRuTWE0dGVyTjNteTZObkN6aEVMaVZkX0VCSno4enNJaks4aEU5WGZKS0JHT3ZrTDc0VHIwZlRtbTlEaUtUbDEwbw?oc=5",
+      "source": "NSP통신",
+      "published_raw": "Wed, 23 Dec 2026 05:42:55 GMT",
+      "date": "2026-12-23",
+      "time": "14:42",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "4f673539f34b73f6",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "NSP통신"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -7005,6 +7424,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "상선 수주 목표 140%, 함정은 13%…HD현대重 복잡해진 도크 셈법 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UdllWNWNDYlFmS0lFQzRWc3RPRkw0VFFnTTdvdFpZSXJBdHZLOVZHUm5FNVRlRWtGZk55eF96TjZKTElYNnAxTnZOaFVZdUtPLWRZOE5nNkVaQ0VD?oc=5",
+      "source": "뉴스핌",
+      "published_raw": "Wed, 23 Dec 2026 05:12:00 GMT",
+      "date": "2026-12-23",
+      "time": "14:12",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "bf10eb593c127508",
+      "ticker": "443060",
+      "company": "HD현대마린솔루션",
+      "sector": "",
+      "sources": [
+        "뉴스핌"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "한화엔진, 한화오션과 1757억5261만원 규모 선박용 엔진 공급계약 체결 - 디지털투데이",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zM2s1VmNwOURscXNxNm1DWUZ1bU5wSUljdjlNb0VvbzJtcU9uc1BXMkFrV3RLWlVYbjVqTDg1UmFHTGpNRE9ZOGdFb3V3TEh3eUY3V2gzUk50VEhtaGJCcHBTbl82Wkk2Vm5Sb2ZvQTNjV3VOb0lpY0p6OA?oc=5",
       "source": "디지털투데이",
@@ -7126,6 +7566,27 @@
       "sector": "",
       "sources": [
         "아시아투데이"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "DB손보, 해외진출 중기 5곳에 기술분쟁 소송보험 지원…코트라와 협력 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNkp3emxzSEppSUVJY20zajdReG0xNkJZd2FKNmVRYUhOalhyNmQxd0pyN3dmNzNGbVhraXpNdWozaTBiMUpkYUdrOEpidGJ5dFBPdllwS0RjSGhBZEgwdTRTQVhXeEtaYVFlTUNsLXZ5RlNIZVBmR0NxZ1Aybk8yRktwbzE?oc=5",
+      "source": "글로벌이코노믹",
+      "published_raw": "Wed, 23 Dec 2026 04:31:42 GMT",
+      "date": "2026-12-23",
+      "time": "13:31",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "951d01dc31058354",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "글로벌이코노믹"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -7342,6 +7803,31 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "LG이노텍, 12g 카메라로 우주서 지구 촬영 성공…우주항공 시장 진출 속도 - 중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BSlh2aG5rdjM3OWdKZEdrRWFPZzkwQ1dlUV8zUWl0Y0dISXV1MW9xa2JQYUd5WDJQdnVFTlpGdFM0Z3FfTmF3bUpkRE5GLXJBc3FvRlZWbk1nWkRHdnZWNU1XQUszOWVlMTlua1RaRTFqQQ?oc=5",
+      "source": "중앙이코노미뉴스",
+      "published_raw": "Wed, 23 Dec 2026 03:00:00 GMT",
+      "date": "2026-12-23",
+      "time": "12:00",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "b97b23930e7fc997",
+      "ticker": "011070",
+      "company": "LG이노텍",
+      "sector": "",
+      "sources": [
+        "중앙이코노미뉴스"
+      ],
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
+    },
+    {
       "title": "[단독] 파라다이스, 고액현금·자금세탁 방지 부실 도마...기관주의·과태료 3억8040만원 - 뉴스로드",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55V1M5RzVZWVUwUnNvSnZHMEdHUDZJUWljc0VwMUkyYTJTaElid0ctQ0JWUVJnY0NiQ0VXUnRTbWloWDVRVldRRTNJVmk0NzZkQnZCZnBXaC1hbk9sQVNhcmJ0SmNVdnYzYm5j0gFvQVVfeXFMTzlwWFd6M2RNbGE3cXd2dHo2MW5nS3Y1NTVRZk1ENGxWdGNOUlBDanRnX3NaXzUwdFNFbVVhaktxU3NuUHRGb0luVUhEQ1lKRUxJaUl4X2hqT0VmNm5UWFJ4czVPdTFSbzR3UHVqZ3Vj?oc=5",
       "source": "뉴스로드",
@@ -7363,6 +7849,31 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "12g 카메라로 지구 첫 촬영…LG이노텍, 우주 장비 진출 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EdlphM192cVctU2J0b0xleklHcXZxdFVybEVnZEtPRXkzNThSbnhlWnlxRno2VjdqUEhWMHNPNVVBelBHZUN0eFRJdVJ4Q0t4ZjVqUXln?oc=5",
+      "source": "헤럴드경제",
+      "published_raw": "Wed, 23 Dec 2026 02:34:48 GMT",
+      "date": "2026-12-23",
+      "time": "11:34",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "e48ca326623b5e88",
+      "ticker": "011070",
+      "company": "LG이노텍",
+      "sector": "",
+      "sources": [
+        "헤럴드경제"
+      ],
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
+    },
+    {
       "title": "씨에스윈드, 독일 Waterekke Energy와 풍력발전기 구조물 공급계약 체결 - 디지털투데이",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiZ0hvT0dhZUwwNXZOUVUwSUdQbG0yQXJoWUYwTVRxR1FBV1NTdVNrc2pLeWZsYkI3UG5IQk5MQWRIai1JMkJIeU5nd19TWmVJZUUzRHhxQ1BBMlhjRFdvV1AtOVJxR1FHbkJEYW8xWnV3RWd3Z3pWWmRxUQ?oc=5",
       "source": "디지털투데이",
@@ -7379,27 +7890,6 @@
       "sector": "",
       "sources": [
         "디지털투데이"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "흑자전환 넘어 성장궤도 오른 '넷마블'...호실적 이끈 김병규 대표 '연임' 굳힐까 - 테크M",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53dGVPVHZ2THlGQWs3dHVTY3NPb05Pd2NXNjVNcGVhek1zcjF6ZGo2QU1CSFNxdFZsbDRyTXVaTnk2X0ZENGEtVDctS2RSS1NYbkV5WDV1RGZKNE5yMGhVWXoxdG9LZ9IBakFVX3lxTE81VlEzR3djb1NJRVYyNnNVNkhmZjdpMU16RTlIMFFPQ2VYSS14elFfck5mSGEyUDFFME5qdWYyTDhtdWMzaFFfOXBmcnl3bk80MXg1ekJCMF9kRnZ2Nk5iNGJqdlBuZTFkU3c?oc=5",
-      "source": "테크M",
-      "published_raw": "Wed, 23 Dec 2026 02:30:44 GMT",
-      "date": "2026-12-23",
-      "time": "11:30",
-      "matched_keywords": [
-        "흑자"
-      ],
-      "news_score": 4,
-      "id": "b7ee4f42bab35dd2",
-      "ticker": "251270",
-      "company": "넷마블",
-      "sector": "",
-      "sources": [
-        "테크M"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -7661,7 +8151,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -7879,7 +8369,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -7904,7 +8394,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -7924,6 +8414,27 @@
       "sector": "",
       "sources": [
         "서울경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "\"해외진출 中企기술분쟁 해소 앞장\" DB손보, 코트라와 '소송보험' 보험료 전액지원 - https://www.catchnews.kr/",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtWUVQQWtCMkQtcEM5alFTYUdCck1EZ1M1QTd1Y1U2dXZYLWNSanBBNFZQVzF0eHZlcm1BcHdPbU5Sa1l6c1VqZ0wzdTNTSXRYZ3RhNk9yYllFbDhJSEdsWUdzX0xRYzItOTJR?oc=5",
+      "source": "https://www.catchnews.kr/",
+      "published_raw": "Wed, 23 Dec 2026 01:54:00 GMT",
+      "date": "2026-12-23",
+      "time": "10:54",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "d9e76243f11219e8",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "https://www.catchnews.kr/"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -7992,25 +8503,29 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "한화에어로, 국내 방공사업 일감 확대..8612억원 추가 수주 - 한국정경신문",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SWGd0N1BIT3dxOTdRbFVwdEpnMXNzVlhSMWZES2hDMExGUWxNS0xSZlJtTm8yMVpTYjdENDhqeF9MaTVsTFI1VVhZWElITkVIRUE?oc=5",
-      "source": "한국정경신문",
-      "published_raw": "Wed, 23 Dec 2026 01:42:31 GMT",
+      "title": "LG이노텍, 카메라 모듈로 지구 촬영…우주 장비 진출 발판 - 민주신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IQ0FQdG9HOVAzTDd4TVRBMEdfdzBGekJQRmVNd2lQUG9WOTg2c2ppMVFJd20yWnBDck44cXpmRWFDamRXUzV4WHlhbWFWdEk3QzgxNE92SGdBNDUxb01DTFg1LUFCUkXSAWtBVV95cUxPTkpwblVPYkdqbXVwVnBrbHNJYnhkVjFvVFlIMUpVclFCekpkOWw3REpPS01ReS12d1ZJOG05c0FGdGRGMVJ6RjFIMlVaMTdhLXBYWW5KZVVjcmVSRGJpbWJvMDJEYy1ORlo4bw?oc=5",
+      "source": "민주신문",
+      "published_raw": "Wed, 23 Dec 2026 01:42:15 GMT",
       "date": "2026-12-23",
       "time": "10:42",
       "matched_keywords": [
-        "수주"
+        "진출"
       ],
-      "news_score": 3,
-      "id": "c170e1bf18d56bd4",
-      "ticker": "012450",
-      "company": "한화에어로스페이스",
+      "news_score": 2,
+      "id": "5ed27ed01921f342",
+      "ticker": "011070",
+      "company": "LG이노텍",
       "sector": "",
       "sources": [
-        "한국정경신문"
+        "민주신문"
       ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
     },
     {
       "title": "롯데웰푸드, ‘칸쵸 호빵’ 등 신제품 호조에 4분기 흑자전환 전망 - 알파경제",
@@ -8166,6 +8681,77 @@
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
+    },
+    {
+      "title": "카카오뱅크, 마스턴캐피탈 인수 완료…내년 자동차 할부금융 진출 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBISlVQV29ER09NX3Y2Umt4R1VwN2ZnbTJwd2NHLWV2aU5XLUxQVXNmN0dCTy1Ic0RuVDV4cHVVemM0dklzVE1EckFxZFJjR1M4amp1S013?oc=5",
+      "source": "헤럴드경제",
+      "published_raw": "Wed, 23 Dec 2026 01:18:01 GMT",
+      "date": "2026-12-23",
+      "time": "10:18",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "744f560ae330d058",
+      "ticker": "323410",
+      "company": "카카오뱅크",
+      "sector": "",
+      "sources": [
+        "헤럴드경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[단독] SK하이닉스·日 나믹스, HBM 핵심소재 공동특허 한·일 등록 - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUFppcUhOcmhRUE4wQ2NWYjdaak9SQ1pfMVhfQUhvd2dkVnc0b0Z4SzU4Y082VVNubWtIcGh1R0FpZzhtM2hCbXhXcEJCNFRFVkRHMi15ZC1YTV9KR3RGZjFzQlFOWGtTbzYySE5tQmFSWHhNUnZ3bkZ6V2htek1HSXh6dUlVN3FZOVppM3lzWnpPaDBzWDJOY1ZFVE1iaXlveHlDWmtWLUUxUkxyNFBmYlNfOUJraXNrY21rZXFEYldFblZVakJUQXhfTnM3QjVGcmNuUDMwaS1JWmJVRE9wTGlDTTNJUnB6YkRYbEtB?oc=5",
+      "source": "데일리안",
+      "published_raw": "Wed, 23 Dec 2026 01:07:00 GMT",
+      "date": "2026-12-23",
+      "time": "10:07",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "d5938b1a42b633cb",
+      "ticker": "000660",
+      "company": "SK하이닉스",
+      "sector": "",
+      "sources": [
+        "데일리안"
+      ],
+      "signal_keywords": [
+        "단독"
+      ],
+      "signal_major_article_count": {
+        "단독": 6
+      }
+    },
+    {
+      "title": "[단독] SK하이닉스·日 나믹스, HBM 핵심소재 공동특허 한·일 등록 - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUFppcUhOcmhRUE4wQ2NWYjdaak9SQ1pfMVhfQUhvd2dkVnc0b0Z4SzU4Y082VVNubWtIcGh1R0FpZzhtM2hCbXhXcEJCNFRFVkRHMi15ZC1YTV9KR3RGZjFzQlFOWGtTbzYySE5tQmFSWHhNUnZ3bkZ6V2htek1HSXh6dUlVN3FZOVppM3lzWnpPaDBzWDJOY1ZFVE1iaXlveHlDWmtWLUUxUkxyNFBmYlNfOUJraXNrY21rZXFEYldFblZVakJUQXhfTnM3QjVGcmNuUDMwaS1JWmJVRE9wTGlDTTNJUnB6YkRYbEtB?oc=5",
+      "source": "데일리안",
+      "published_raw": "Wed, 23 Dec 2026 01:07:00 GMT",
+      "date": "2026-12-23",
+      "time": "10:07",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "ce2a4edd60d85313",
+      "ticker": "034730",
+      "company": "SK",
+      "sector": "",
+      "sources": [
+        "데일리안"
+      ],
+      "signal_keywords": [
+        "단독"
+      ],
+      "signal_major_article_count": {
+        "단독": 6
+      }
     },
     {
       "title": "한화에어로, 슬로바키아 총리까지 나서 적극 '러브콜'…전차 수주전 힘받나 - 더구루",
@@ -8336,6 +8922,28 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "[단독] 전북은행, 국내 금융권 최초 리플 페이먼츠 기반 해외송금 상용화 [은행권 해외송금 새판 짜기] - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HdkhSWTVYVzExQ2E0ZFY4UTZUa1piU0VKR3dUWFRIUk9IR1BvT0c4SjluM0o5Vlp6cVc2OFF0cTUzM3R4emxjZW1SbTQ2T19KNEVsbmJR?oc=5",
+      "source": "헤럴드경제",
+      "published_raw": "Wed, 23 Dec 2026 00:33:58 GMT",
+      "date": "2026-12-23",
+      "time": "09:33",
+      "matched_keywords": [
+        "단독",
+        "상용화"
+      ],
+      "news_score": 5,
+      "id": "9d7b58431d294c1b",
+      "ticker": "175330",
+      "company": "JB금융지주",
+      "sector": "",
+      "sources": [
+        "헤럴드경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "LGD 2분기 영업손실 1천77억원…상반기 기준 5년만에 흑자(종합) - 매일경제 마켓",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Ny02NUNMUXgwR2tscUl2RG85MlJZa3o3ZUVpT2JpNWFBdnlKX0I3dENuRHN2eGNmZnU2eFdvYnpDdTZOQnlIbzFMbnBqbmJXSnc?oc=5",
       "source": "매일경제 마켓",
@@ -8397,6 +9005,56 @@
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
+    },
+    {
+      "title": "LG이노텍 카메라, 누리호 타고 우주 진출…지구 촬영 첫 성공 - 워크투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydG1aVUpOX1RlWnI0S1FwYXpYTm1nNnk2c0R0LTF6TWJyUWI5djMtVGZCQkpmUFNNMEZyY1oxR3k2RThqaVBUcGhNX05HMGJINmJKNklQZGVXQmEteXJyVUpTWldMMUhuamdqTg?oc=5",
+      "source": "워크투데이",
+      "published_raw": "Wed, 23 Dec 2026 00:21:00 GMT",
+      "date": "2026-12-23",
+      "time": "09:21",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "f78805cd9af1d7a7",
+      "ticker": "011070",
+      "company": "LG이노텍",
+      "sector": "",
+      "sources": [
+        "워크투데이"
+      ],
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
+    },
+    {
+      "title": "LG이노텍 카메라 모듈, 누리호 위성서 지구 촬영 성공···우주 시장 진출 시동 - 스마트비즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DZGFtd2VaTF9SSkQ1bmZ4RFVGZHQ5UEJFaWJ1MjdMZmdvMmZndkd6d1hoTzgyQ0xMMnZ5VFlpb1ZBSjBVUGJlTU41VmxDNklUM1lBTG44bEpNekVZX29aY19SSUEwTTZGeE1LRg?oc=5",
+      "source": "스마트비즈",
+      "published_raw": "Wed, 23 Dec 2026 00:19:53 GMT",
+      "date": "2026-12-23",
+      "time": "09:19",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "3276be0a05fe535e",
+      "ticker": "011070",
+      "company": "LG이노텍",
+      "sector": "",
+      "sources": [
+        "스마트비즈"
+      ],
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
     },
     {
       "title": "CJ제일제당·CGV ‘CJ더마켓’ 플랫폼 고도화 나서·단독 콘텐츠 경쟁력 강화 - 여성소비자신문",
@@ -8504,6 +9162,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "DB손해보험, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnazA0U0phODV1U0FuT3phUExfUFgtMTRCaXM5N0oyRlVDY3lZZE9hZ3RVU1NfbXB1a3dSS3dkWjlval8yNXEwcnpMQk1pUQ?oc=5",
+      "source": "전자신문",
+      "published_raw": "Wed, 23 Dec 2026 00:05:36 GMT",
+      "date": "2026-12-23",
+      "time": "09:05",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "b576efdaa843e557",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "전자신문"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "제철소 AI를 새 먹거리로…포스코DX, 2027년 외부 시장 진출 - 뉴스퀘스트",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01VWFucDhOeFMxSUNmcHpZdlVWQWY1d2UyOVdDR2RXNFpNMXJpVU1tNnpiZUtnWUtnVjZZMm1lVWVLMmFHZzdTdUpLVF9VLVRiQ0FBRXhYdV85dkNjWmZ1bmduQk9QZmVjeVlfekxmdw?oc=5",
       "source": "뉴스퀘스트",
@@ -8541,6 +9220,52 @@
       "sector": "",
       "sources": [
         "뉴스핌"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "LG이노텍, 차량용 카메라 기술로 우주까지 진출 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JUmtwM2tDU0tyQnROdGRRYlNpUHBlS0ZTenpscnVGNU8wX1hiUXJYcUdHajkyTG9EVG5MQUVORjlpYkViODNOQU9KV2taSHpFMVJscHFTOExwMS1l?oc=5",
+      "source": "뉴스핌",
+      "published_raw": "Tue, 22 Dec 2026 23:56:00 GMT",
+      "date": "2026-12-23",
+      "time": "08:56",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "560f491bc820dedf",
+      "ticker": "011070",
+      "company": "LG이노텍",
+      "sector": "",
+      "sources": [
+        "뉴스핌"
+      ],
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
+    },
+    {
+      "title": "DB손보, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원 - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRlFDS3NJZFN4aVZmZk9ucGJrZjJLNzVWRWlsbFN6S1RNVkpjdDVXN3pXakpSOU1pWDFUeFA3WEMydHdrRzZtVTN3cXhZY09YRGhLWmJVaVp5R20yZ0w1Mi1yelpnRTAwTWp1RV8yUWgzSXhIV0trWExkXzlhUWsxcWIwSy0taFNLMG82Z0JyMGtkNGY3YTRweTljOS10c055clRKR3dmVEE4TDMxa0gwNjA1Z2JuX3hKNHRGWXphaXVlUnliVlZDLTJUT0Mzbl9WeTJvNGI4bEx2MTJtZlNnOWNhLVFKV2J4Wmt1cjFqWFhjempUclpSa0FFdFFCdmwwWHc?oc=5",
+      "source": "데일리안",
+      "published_raw": "Tue, 22 Dec 2026 23:51:00 GMT",
+      "date": "2026-12-23",
+      "time": "08:51",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "55780b6bb03e6ba0",
+      "ticker": "005830",
+      "company": "DB손해보험",
+      "sector": "",
+      "sources": [
+        "데일리안"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -8601,6 +9326,27 @@
       "id": "0d3b05e6e950e333",
       "ticker": "003550",
       "company": "LG",
+      "sector": "",
+      "sources": [
+        "뉴스밸류"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[심층 분석] LG유플러스, 차량용 AI 에이전트 시장 진출…통신에서 모빌리티 플랫폼 기업으로 사업 확장 - 뉴스밸류",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jSS1iekM3ZzRXS3pfbjgzdjJDcFE1eHcyNzFRbUNVVERXb05lSmdIWG56ZlBzcjd3eXdVbERaWWpQcnVDWENpWmVYWURNWmd3b01objBrNzJheGxHc2FfWFEzQ1h2ZFJTZGc?oc=5",
+      "source": "뉴스밸류",
+      "published_raw": "Tue, 22 Dec 2026 23:45:00 GMT",
+      "date": "2026-12-23",
+      "time": "08:45",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "fe3770cf2775afce",
+      "ticker": "032640",
+      "company": "LG유플러스",
       "sector": "",
       "sources": [
         "뉴스밸류"
@@ -8688,6 +9434,93 @@
       "sector": "",
       "sources": [
         "녹색경제신문"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "NH투자증권 \"피스피스스튜디오, 중국 직진출 효과로 내년 흑자전환 전망\" - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QZFZzVmRTZnZPUzdSNW1wTFBJOVlFUFNaR1lLcnpvLTEyQ3lpQUJiVDQ5VlhHSGtKSUppR0NPUW8zOEZtZXFLTkZKSTJxZ2ZYVXR5Zg?oc=5",
+      "source": "이투데이",
+      "published_raw": "Tue, 22 Dec 2026 23:23:00 GMT",
+      "date": "2026-12-23",
+      "time": "08:23",
+      "matched_keywords": [
+        "흑자",
+        "진출"
+      ],
+      "news_score": 6,
+      "id": "7a2636732948d1dd",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "이투데이"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출로 회복 기반…2027년 흑자전환\" - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRDdsamQ3cGszUzBSZXRZU3IwWU1fUTRWX1BPR19tRTdUQmNoOXJhc2JMbGlSMDA3NzBnQ0RNdVd6Z1pQWnQ0V1NLQ2l2eHl4bm1jRHNrbGdza0w1?oc=5",
+      "source": "뉴스핌",
+      "published_raw": "Tue, 22 Dec 2026 23:15:00 GMT",
+      "date": "2026-12-23",
+      "time": "08:15",
+      "matched_keywords": [
+        "흑자",
+        "진출"
+      ],
+      "news_score": 6,
+      "id": "ca1a70ede6dda7ee",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "뉴스핌"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "원가 '부담' 털고, 해외서 '날개' 단 롯데웰푸드...FCF 흑자에 순상환 \"일석이조\" - 청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PbldLZm95Ym9UMC01N3JjZnlnOThIMnlEMUNpSWJpemJvMzF2allnQnFrOHRCUEpoZ3J4dFJUNC03NW5pMEF0V0hjV3RISW5lZlVrVm15d3ZYUVJVZjdQTVhSaVdGN1U?oc=5",
+      "source": "청년일보",
+      "published_raw": "Tue, 22 Dec 2026 23:00:03 GMT",
+      "date": "2026-12-23",
+      "time": "08:00",
+      "matched_keywords": [
+        "흑자"
+      ],
+      "news_score": 4,
+      "id": "6f9530148c6bdc0d",
+      "ticker": "280360",
+      "company": "롯데웰푸드",
+      "sector": "",
+      "sources": [
+        "청년일보"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "NH투자증권 \"피스피스스튜디오, 中 직진출 효과 본격화…내년 흑자전환\" - 팝콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUllicXF4dUN3RjVZekpqMUJ2bElnSjl0Ykk3dDNvbzFWcWllanVXNS1tbkhKbVlaVFdVbWN4WnRackJoQlVFTEtYRmNBaV9uamNaQjlkdm05cW10c2xoMGs2R0x1MHN0a3Rra3BfZw?oc=5",
+      "source": "팝콘뉴스",
+      "published_raw": "Tue, 22 Dec 2026 22:54:29 GMT",
+      "date": "2026-12-23",
+      "time": "07:54",
+      "matched_keywords": [
+        "흑자",
+        "진출"
+      ],
+      "news_score": 6,
+      "id": "27d86655fa9e3edb",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "팝콘뉴스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -8890,6 +9723,31 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "[2026 키워드-반도체팹] 삼성물산·삼성E&A·SK에코플랜트, 역대급 수주와 아쉬운 이익률 - FETV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNEF5WFpiSVN4eTZlSEVrd3ROQTlFQ2psZVRVRUpkOHZKMUVFNXlTYnhNSDlPbTRxdVlGYzdVTjJsMDFkbjRHYkRkVVpEb2JDTlNBSlBYdzc3Y3RnQkxfRm5VTjZtYzdr?oc=5",
+      "source": "FETV",
+      "published_raw": "Tue, 22 Dec 2026 22:00:00 GMT",
+      "date": "2026-12-23",
+      "time": "07:00",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "bec14948b0b13f2a",
+      "ticker": "028050",
+      "company": "삼성E&A",
+      "sector": "",
+      "sources": [
+        "FETV"
+      ],
+      "signal_keywords": [
+        "수주"
+      ],
+      "signal_major_article_count": {
+        "수주": 3
+      }
+    },
+    {
       "title": "포스코퓨처엠, 포항 공장에서 LFP 양극재 첫 출하…ESS 시장 진출 - 핀테크경제신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vV0tmTWZlSjM4V1dtR3ZPcTRVeGVaNUtpSTBSeU1Db2FhUkxLWm1DNnJNS0FqUUJSOWlONnFaNlpxdjdKWFlwTlhMdHpqNUcwOEdqbjY2dEo1SGlnckJpREdubkxJNFpj?oc=5",
       "source": "핀테크경제신문",
@@ -8906,6 +9764,27 @@
       "sector": "",
       "sources": [
         "핀테크경제신문"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "농심, 냉동김밥 제조사 '올곧'에 150억원 투자…사업 진출엔 선 그어 - 뉴스저널리즘",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2NnFWb3VlVl9qTHRyNkt3bzROeFFkeUxRcTFDSDBXVG5QMncxakZicHNMY3hoY2lHU0oxTFMwZW5HWTlKOUZ1clloRVA0dG1XNV8yOWZYZ2RVWkJ4b3UyUGo0elZfQzR4LVVB?oc=5",
+      "source": "뉴스저널리즘",
+      "published_raw": "Tue, 22 Dec 2026 21:15:05 GMT",
+      "date": "2026-12-23",
+      "time": "06:15",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "fd1d59c292648dd4",
+      "ticker": "004370",
+      "company": "농심",
+      "sector": "",
+      "sources": [
+        "뉴스저널리즘"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -8995,7 +9874,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -9020,22 +9899,22 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "GS건설·포스코이앤씨, 필리핀서 5719억원 규모 도로공사 수주 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rOXhXU2NjN2RCNEZxbGRvU3RScHVDUVY0enEzTnpJd3ZRYWthN25acDQ3Z1RMemRfSEsxeFJ1TTRBUElxNGtwcS1iZ0s4eTJqNEVjUzk1Z28yRE16MVAydTdaLWFtSkJEd2fSAW9BVV95cUxNV0xNOGhjN0p5eDFaTFNkSVVnQk1pX0VQRng4OEhPQmsyLWlYQ2NJY0JucEJfNzdlU19xN3l1Nnc5QnpveUNZLUlmTmtMZ2dxRGtxSGQ5Y3ROYmdfYzVnRkRmQUVwd0R6Zkd1eW5iWGs?oc=5",
-      "source": "머니투데이",
-      "published_raw": "Tue, 22 Dec 2026 16:11:48 GMT",
+      "title": "[속보] 하이브, 3분기 영업이익 1885억원…전년 동기 대비 흑자전환 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uLWIxNGV4X0QzVW9iZGxnT2RsRmp0VkpEX3BVU1Y2YUcyek4xWXZQU1RMYzN2cmt1Tmg1MmdDV1JrOGNpM3kxQU9FWU43OF93d0dYZ1g5SVgwbDkwdEVMWk05VQ?oc=5",
+      "source": "CBC뉴스",
+      "published_raw": "Tue, 22 Dec 2026 16:17:33 GMT",
       "date": "2026-12-23",
-      "time": "01:11",
+      "time": "01:17",
       "matched_keywords": [
-        "수주"
+        "흑자"
       ],
-      "news_score": 3,
-      "id": "adc5530282d2e2d8",
-      "ticker": "078930",
-      "company": "GS",
+      "news_score": 4,
+      "id": "82e1a5ad3be312e6",
+      "ticker": "352820",
+      "company": "하이브",
       "sector": "",
       "sources": [
-        "머니투데이"
+        "CBC뉴스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -9057,6 +9936,27 @@
       "sector": "",
       "sources": [
         "뉴스밸류"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "힘스, 삼성D에 포토마스크 검사기 공급…100억원 수주 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RVTZGRVRobGNmMGVycnhRRkJKd2YtQWRiaWFJeTVJTHpxbzYzVlBhcEs1REFvX0VqZ25NM2NYTElfd3hPZTE0bWZTR3RscVBLc18xSUExdEhnTW5xQ3hYSlZVVmZRZw?oc=5",
+      "source": "디일렉",
+      "published_raw": "Tue, 22 Dec 2026 12:39:30 GMT",
+      "date": "2026-12-22",
+      "time": "21:39",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "6aafae03af0c4d01",
+      "ticker": "005930",
+      "company": "삼성전자",
+      "sector": "",
+      "sources": [
+        "디일렉"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -9124,6 +10024,27 @@
       "sector": "",
       "sources": [
         "SBS 뉴스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "수요부진에도 적자폭 줄인 LG디스플레이, 4Q 흑자 기…-증권플러스 - 증권플러스",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1OTA0TFdzblNDUnd4cGZiWDRMUV9BZUlDLU1peUk2Z2ppb0Q5S1BWcXFEUjFYNUhBdlVyUTFTUkxKdGpXRXBveW0wOVlhTzZ4bmlsZG0zVQ?oc=5",
+      "source": "증권플러스",
+      "published_raw": "Tue, 22 Dec 2026 10:58:15 GMT",
+      "date": "2026-12-22",
+      "time": "19:58",
+      "matched_keywords": [
+        "흑자"
+      ],
+      "news_score": 4,
+      "id": "6359dcfd9f23f9a8",
+      "ticker": "034220",
+      "company": "LG디스플레이",
+      "sector": "",
+      "sources": [
+        "증권플러스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -9313,6 +10234,52 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "12g 카메라로 지구 첫 촬영…LG이노텍, 우주 장비 진출 - 헤럴드경제 미주판",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XczJUc0hMY0FLSWVGZzE1NW43TmR2ZkI5V05NUlJHUm45aHN5YzlmUDF2Mzg3c0k4OGcxSTlRbFZOdG45Z2YtMU9XYUtyVDV3V1IzdXRvQlBRa3UzTTdENA?oc=5",
+      "source": "헤럴드경제 미주판",
+      "published_raw": "Tue, 22 Dec 2026 09:34:00 GMT",
+      "date": "2026-12-22",
+      "time": "18:34",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "507e6f2bb07be717",
+      "ticker": "011070",
+      "company": "LG이노텍",
+      "sector": "",
+      "sources": [
+        "헤럴드경제 미주판"
+      ],
+      "signal_keywords": [
+        "진출"
+      ],
+      "signal_major_article_count": {
+        "진출": 3
+      }
+    },
+    {
+      "title": "[단독] 뉴진스 민지, 연기 활동은 탈하이브? 배우 소속사와 연기 도전 - 네이트",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TVlBEdk83THlMWWhKZHNMakFCTXVwQ2FpSHZQSkM2U05WNlJ3TXlHbjdQSjVIOFI4MkV6UG9COEZEYjFjWi1zSVg1TDVmRFJndG93MThjUmRzUFdaa2t3RA?oc=5",
+      "source": "네이트",
+      "published_raw": "Tue, 22 Dec 2026 09:32:00 GMT",
+      "date": "2026-12-22",
+      "time": "18:32",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "b824280318bbeb89",
+      "ticker": "352820",
+      "company": "하이브",
+      "sector": "",
+      "sources": [
+        "네이트"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "효성중공업, 수주 부진 속 맞는 '단비'…2500억 계열사 일감 - Daum",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BRHg3ellKS1o0TVNvTVhMalZqNGZhRmNXNkdRUjlYeDdqNUdlWVpuT0wtUC15b2lrTURkbXlZN2tQVUdMd2c?oc=5",
       "source": "Daum",
@@ -9350,6 +10317,27 @@
       "sector": "",
       "sources": [
         "백세시대"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "농심, 건기식 해외 사업 키운다…누적 매출 1300억 '라이필' 中진출 - 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RemZVYVBsVWpMc0J4N0t4aEpkT0pKX3loWVpzTzQ2RWRYQjJpbHpVSF9pMjBGbWpMQ3lGa0NhbkFLbUtJYUFyQnQtOHRyX1ZwMkpiUVVJY2lUQ1pCZk9valp0MlpFUmhwdmttNVMtank?oc=5",
+      "source": "위키리크스한국",
+      "published_raw": "Tue, 22 Dec 2026 09:00:00 GMT",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "39f69297d2131ae1",
+      "ticker": "004370",
+      "company": "농심",
+      "sector": "",
+      "sources": [
+        "위키리크스한국"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -9480,6 +10468,27 @@
       "sector": "",
       "sources": [
         "ThinkPool"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "카카오뱅크, 마스턴캐피탈 인수 완료…내년 자동차 할부금융 진출 - 헤럴드경제 미주판",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCS2FwQmI3TjJocWxVNk5rYnB5VktWc1hJUG95dXl6R1Y0VHlwRXNrSFg5ZHhWWnROUmNlTEhFd1VpdXpSUzhTS2NxbTBSU1dneFd3RWdtMmYzYTlGeTJlYw?oc=5",
+      "source": "헤럴드경제 미주판",
+      "published_raw": "Tue, 22 Dec 2026 08:18:00 GMT",
+      "date": "2026-12-22",
+      "time": "17:18",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "8db5db8dd36b8e7a",
+      "ticker": "323410",
+      "company": "카카오뱅크",
+      "sector": "",
+      "sources": [
+        "헤럴드경제 미주판"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -9696,7 +10705,7 @@
     },
     {
       "title": "[범LG 분가 30년 성적표 ②] LS, 수주잔고 20조로 다음 10년을 예약하다 - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xWElJYWZXTU04cGJpZjVjZW5KTnVKc0VuSkhqSXNEUUJaZGwzdzVJYzFkUjgza0p2d3RoX3RsZ1ZBeHVyVDVNRHk2WkhWT0FPR1d5S2dUMjA3QjVkbEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wOWUtdXpITzU0NkhBWk9iRTBsOU1pcVMzSFdRSkJUZ0FmTHFGV0dSSjRERDIxZWU2LW1FOVpOMEFpZmQtd3dRdzBPTzJWVUpydS1acTBVZTBoN2M?oc=5",
       "source": "뉴스투데이",
       "published_raw": "Tue, 22 Dec 2026 08:00:00 GMT",
       "date": "2026-12-22",
@@ -9705,7 +10714,7 @@
         "수주"
       ],
       "news_score": 3,
-      "id": "04369dcd69f6e5f6",
+      "id": "cafbeee3347c9558",
       "ticker": "006260",
       "company": "LS",
       "sector": "",
@@ -10119,6 +11128,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "K방산주 이틀 연속 강세… \"내년 빅4 수주 150% 증가\" - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKTGNtRzBqbHRYNzh6N1A3XzZRVXVKY1N1TEZTZ2J0ZG5IRk5Dd0wyMFNLTjA3TFJMN2FUaTZ4OE5ldU12NWNldWFOT0gtYWd2dGRxUTg3MVlpUQ?oc=5",
+      "source": "한국경제",
+      "published_raw": "Tue, 22 Dec 2026 07:02:15 GMT",
+      "date": "2026-12-22",
+      "time": "16:02",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "dab93a1791b59260",
+      "ticker": "047810",
+      "company": "한국항공우주",
+      "sector": "",
+      "sources": [
+        "한국경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "[단독] CJ제일제당 '비비고 밥상' 필리핀 상륙…홍콩·베트남·인도 이어 4번째 - 소비자가 만드는 신문",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sYS02dWgtYS1BODNkU3cwS3ZIU3daVXVzMkljZ3N1T09SNmlSd0UyWU01bWNSTEhlLTF4ZWViQmhKVEJOdEs1V0F0ZUFWR21PdlpaUWN3Tl9oV3VSb3ltR2sydG5MSXBNajBxSDZPdVUtaXc?oc=5",
       "source": "소비자가 만드는 신문",
@@ -10177,27 +11207,6 @@
       "sector": "",
       "sources": [
         "디지털데일리"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "코웨이, 서울대 독점 기술 적용…미생물형 음식물처리기 차별화 - 일요주간",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lMWxJYW8ybFhFdEZLTS1NY2Q3dnI2bzlvWHhra2NqYVJiZjNxME9INmNUWFBQNDZJTnRyMldaMnFkTFdDZ0hoZGVSR2psd2RCYWd4Q0hKenZMZDNzbEFjVmUxMldqVzdNMUljNlJwUjZvd9IBckFVX3lxTE9lMWxJYW8ybFhFdEZLTS1NY2Q3dnI2bzlvWHhra2NqYVJiZjNxME9INmNUWFBQNDZJTnRyMldaMnFkTFdDZ0hoZGVSR2psd2RCYWd4Q0hKenZMZDNzbEFjVmUxMldqVzdNMUljNlJwUjZvdw?oc=5",
-      "source": "일요주간",
-      "published_raw": "Tue, 22 Dec 2026 06:52:01 GMT",
-      "date": "2026-12-22",
-      "time": "15:52",
-      "matched_keywords": [
-        "독점"
-      ],
-      "news_score": 4,
-      "id": "e9a6c1bec4ad1e75",
-      "ticker": "021240",
-      "company": "코웨이",
-      "sector": "",
-      "sources": [
-        "일요주간"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -10287,22 +11296,43 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "GS건설·롯데건설·현대건설, 해외 인프라 수주·디지털 소통·연말 나눔 실천 - 라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPMUFKd1NHZHMyVUN5aUhqaFowa245Y2gwNUNfaDI3OHhOV3FmbUN3NFFVYndBNndaZktfWUNZZk5MYl8wSHJlUk5ldDZjOGlyV0dGWjE3R29nR2RmSmxYWmhwMzQ0OXA3NXUw?oc=5",
-      "source": "라이센스뉴스",
-      "published_raw": "Tue, 22 Dec 2026 06:30:00 GMT",
+      "title": "[단독] 삼양식품 건면 브랜드 '탱글', 올해 매출 100억 돌파 - 뷰어스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnbi1Ib2szeGNOVlV4eVpPa2lZMVlmRFl5aE1DV1JzMUZyVjFhS0dZZ1JqSTJzN2tZZU1DdkFPSG9BYzFiU1lJV21mLVU4QTU5RnBhRG9WSzY?oc=5",
+      "source": "뷰어스",
+      "published_raw": "Tue, 22 Dec 2026 06:31:23 GMT",
       "date": "2026-12-22",
-      "time": "15:30",
+      "time": "15:31",
       "matched_keywords": [
-        "수주"
+        "단독"
       ],
-      "news_score": 3,
-      "id": "d00e267779e0b771",
-      "ticker": "000720",
-      "company": "현대건설",
+      "news_score": 2,
+      "id": "1b0bc3b6f8234b4d",
+      "ticker": "003230",
+      "company": "삼양식품",
       "sector": "",
       "sources": [
-        "라이센스뉴스"
+        "뷰어스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "한국항공우주, 보잉과 2339억 규모 공급계약 연장 - 데일리바이트",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbEU1TXY4YV9fN3ZpZTB2NEtkczlDeXljNGpHVzBNd1cwMVpmcnlYTGhpRGh3cHVudlBoeUhfOHJ4V21wa3JLelRPQi1WUFBLallEaWcweXhranhWMUUzRlFBSHlibDFxWVhIcE5OVHA2VXhSWTFXeXRGdDFHdmNONWVtWklkSFRlUDhCWTZBUE9HSW5NSVE?oc=5",
+      "source": "데일리바이트",
+      "published_raw": "Tue, 22 Dec 2026 06:24:46 GMT",
+      "date": "2026-12-22",
+      "time": "15:24",
+      "matched_keywords": [
+        "공급계약"
+      ],
+      "news_score": 3,
+      "id": "d0227d9b8198ce1b",
+      "ticker": "047810",
+      "company": "한국항공우주",
+      "sector": "",
+      "sources": [
+        "데일리바이트"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -10665,6 +11695,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "대한조선 | 2030년까지 확보한 수주 물량, 고수익성과 주주환원 확대 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXE5YnlXLXpzWi1ySGJSd1lQSk9lWWZ2VF9VU1BXVWZ6RHdvdENpb05hQWJaNm5wWlB2Qm02UmZ2RnEzMVN4VDBURnQwSUJxdHFXa3pGNThscUZrdzVVX1JoUDFvVHVLSVRwejVGMWkxZWh3NDhZdVZVMVR2U2dXejZtNGdtMVV2?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "published_raw": "Tue, 22 Dec 2026 05:50:00 GMT",
+      "date": "2026-12-22",
+      "time": "14:50",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "4468f55096dfe680",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "네이버 프리미엄콘텐츠"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "대웅제약, 노안 개선 점안제 ‘니어에이드’ 품목허가 획득⋯안과 사업 진출 - 브릿지경제",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05Q0NHZzNhSjNXdXJnb3ZOa29FSHJDRUwzR2Vuejh2am1ocDFpUWVoaGFRLVAyYWMzT29OS0Fsa0lDQk9JVDJVeU5OVnY5UFNQakdHRTVNYw?oc=5",
       "source": "브릿지경제",
@@ -10723,27 +11774,6 @@
       "sector": "",
       "sources": [
         "신아일보"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "대한전선, 완도금일 해상풍력 5980억원 수주 눈앞 - 디일렉",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fampIVDlfclBoazh0aWE5T0dGTlNHZzN4X0dtZkNBcjRGc3lUeEdhNUxNV2JKemNBbXJ5c1lsY2N3WFAxX3IxSUl6ZjcxalFNT2xMZlo3Z1Vndko5N0NEUjN1QXZxdw?oc=5",
-      "source": "디일렉",
-      "published_raw": "Tue, 22 Dec 2026 05:39:30 GMT",
-      "date": "2026-12-22",
-      "time": "14:39",
-      "matched_keywords": [
-        "수주"
-      ],
-      "news_score": 3,
-      "id": "43888ed3b448fc4e",
-      "ticker": "001440",
-      "company": "대한전선",
-      "sector": "",
-      "sources": [
-        "디일렉"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -10912,6 +11942,27 @@
       "sector": "",
       "sources": [
         "메디칼업저버"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "GS건설·포스코이앤씨, 필리핀 도로공사 수주 [건설·분양오늘] - 시사오늘",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53V3RzQ3cwWVE4YkJxZHhGNkwyWnF2bW4yaklnOFJvV1FhQTFTSWYtMEs5aGx1dzdaV1pPWEJxd3daNEtJNEt6cTljVlZmN2pGbU5ZZlNDOVNDUDdsMTI0VlhiOXNqMnlBYWpV?oc=5",
+      "source": "시사오늘",
+      "published_raw": "Tue, 22 Dec 2026 05:23:49 GMT",
+      "date": "2026-12-22",
+      "time": "14:23",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "05f553b61f5e8e36",
+      "ticker": "078930",
+      "company": "GS",
+      "sector": "",
+      "sources": [
+        "시사오늘"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -11295,7 +12346,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -11320,7 +12371,7 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
     },
     {
@@ -11845,6 +12896,27 @@
       "id": "8dc0699b81007ee7",
       "ticker": "035720",
       "company": "카카오",
+      "sector": "",
+      "sources": [
+        "뉴스워치"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "[초점] 카카오뱅크, 캐피탈업 진출…제휴에서 경쟁으로 - 뉴스워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jck1TSjAyOWdIQ2NnWUZZdm9HM3haRlU4Vk5Sb1ZpbnZzelltUy1SMllHeDFyWVAzNWY1MnN3b0phMzZoSG80S0hyWHJKSENvci1PbDRWUGcxcU5wZ0VhUmxEd0Fqa0dtN1E?oc=5",
+      "source": "뉴스워치",
+      "published_raw": "Tue, 22 Dec 2026 02:17:36 GMT",
+      "date": "2026-12-22",
+      "time": "11:17",
+      "matched_keywords": [
+        "진출"
+      ],
+      "news_score": 2,
+      "id": "ba11ecd4128b7b10",
+      "ticker": "323410",
+      "company": "카카오뱅크",
       "sector": "",
       "sources": [
         "뉴스워치"
@@ -12499,6 +13571,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "[단독] 농심, 미국서 ‘냉동김밥’ 판 키운다…매출 81억 회사에 150억 투자 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzb0RybUxlbDBzY1NoOWt6WlV2RC1nQ0FsYWJhUlB2NmNHUXRKRGNWWUhfeFNpdjNDZW95NkJWU2Iya2JBRGlfQm5ENGtkSy1RUTg3TmRB?oc=5",
+      "source": "매일경제",
+      "published_raw": "Tue, 22 Dec 2026 00:43:13 GMT",
+      "date": "2026-12-22",
+      "time": "09:43",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "850b4dff8926fc5f",
+      "ticker": "004370",
+      "company": "농심",
+      "sector": "",
+      "sources": [
+        "매일경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "한화투자증권 “LIG D&A, 천궁-II 수주 확대·대드론 유도무기 신규 수요 주목”…목표주가 상향 - 에너지경제신문",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42TUwtMGR0VDdDR3FKcnNXOWRsM0VQVk5XRXN3NndCM19QbFBLV1BFNjdtNndDeTBGWmk1ZHlfQWE1M1hMNEZOSlNKenMzMjFfcUJzcVZUelBtSTA?oc=5",
       "source": "에너지경제신문",
@@ -12701,7 +13794,7 @@
     },
     {
       "title": "두산퓨얼셀 수주 299억원, 매출 대비 6.57% - 데일리인베스트",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tX0lraTRkMjlnUzJPX0htc2JYbU1Oa25hN1dOZ1luUXJSUm5ib0drZkRoMlptdU9qR0JsOEE1Ry1kM2VXMnNnNWtScUlZVWJKQWg2emxBdHlReE0zazVqbnU0dklXT0VrcmVHUdIBb0FVX3lxTE42aXdnVkJrLTBIbTNuTFhMRHNqQUpUa1hmVUpONG5ENzBJUEZsM0NhZExuWUdwMTlOTjg3dm5uSEZHcVlJdzh4QzdENVJaeVdlYzZlUGdOdXg1Ql8tNm9fTGhvRXhidmZGaGdfQUN4VQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZXVKOF83dWxZbjJwZFdwV2h5YlJ5ZUZCMmt2cUhZLUVCaldFMEJnYmtVWU5veDlRSG95bnlod2toSjNzZmFKd2tsOHlSUC1rSHNQaUtxSmdaR0JDUXFRaHFKOXhEeGV1ZG1z0gFvQVVfeXFMTjZpd2dWQmstMEhtM25MWExEc2pBSlRrWGZVSk40bkQ3MElQRmwzQ2FkTG5ZR3AxOU5OODd2bm5IRkdxWUl3OHhDN0Q1Ulp5V2VjNmVQZ051eDVCXy02b19MaG9FeGJ2ZkZoZ19BQ3hV?oc=5",
       "source": "데일리인베스트",
       "published_raw": "Tue, 22 Dec 2026 00:20:42 GMT",
       "date": "2026-12-22",
@@ -12710,7 +13803,7 @@
         "수주"
       ],
       "news_score": 3,
-      "id": "940e91e4612cff98",
+      "id": "232f7859b20c0f9c",
       "ticker": "000150",
       "company": "두산",
       "sector": "",
@@ -12758,27 +13851,6 @@
       "sector": "",
       "sources": [
         "파이낸셜뉴스"
-      ],
-      "signal_keywords": [],
-      "signal_major_article_count": {}
-    },
-    {
-      "title": "두산퓨얼셀 수주 310억원, 매출 대비 6.82% - 데일리인베스트",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYWN6M3ZTa1JhdlZQZTVpRUVwQWNIZzZNWHRJR0ZtSXRZbUdjclVsMTRuM0t3cjJLSFZOekpsbkkzSzJqZndQQkdSVlJZdkJvZzRMYTBWTFkwb2FlY2g2R2ZUQkNkc2llUGRn0gFvQVVfeXFMTUZwdWpfcjdmQlNET2E4aGw2UnNtWnBObUc2eGJGMXhURjlaVkItaDBJeC0tak9tQ0h4OWVvZ2Q4ZFh3X1NDeFZIOWRhbUNkWnhaeEpzWG5LS1pnclpGZElfelMwXzMwWVRjM3cwbzMw?oc=5",
-      "source": "데일리인베스트",
-      "published_raw": "Tue, 22 Dec 2026 00:16:47 GMT",
-      "date": "2026-12-22",
-      "time": "09:16",
-      "matched_keywords": [
-        "수주"
-      ],
-      "news_score": 3,
-      "id": "e977d683ff935eee",
-      "ticker": "000150",
-      "company": "두산",
-      "sector": "",
-      "sources": [
-        "데일리인베스트"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -13044,6 +14116,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "[단독] 알뜰폰 가입자 전용 고객서비스 앱 나온다...LG유플러스 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XU1phMHZSTm01UUhzU2Y2UW9yM2NNQjF1QTZJbUM4MF83LWxYckpDbFV6ZFRaMmY1dkNwMGVMNHNuQmY5dHVXUkdfM1p3N1lfQzBZUG41OVdKUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published_raw": "Mon, 21 Dec 2026 23:28:23 GMT",
+      "date": "2026-12-22",
+      "time": "08:28",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "a65da650a2b69910",
+      "ticker": "032640",
+      "company": "LG유플러스",
+      "sector": "",
+      "sources": [
+        "파이낸셜뉴스"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "K-조선 빅3, ‘바다 위 AI 데이터센터(FDC)’ 선점 경쟁...“첫 수주 임박” - 코리아리포트",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FdUozR3dic1QyeXlfODBocVhVTnFBSXhKUUlaMFNXWFVtT0l3bURmR2Uxb1pUQ0tvdVliaGtiVXhjbE00MHdTQ3ZXUERnUnhoaXVqWFk5RXdvbDlvYzgxM1F3MFNnWHF5NlNBTjV0VWM?oc=5",
       "source": "코리아리포트",
@@ -13085,6 +14178,27 @@
       "sector": "",
       "sources": [
         "코리아리포트"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
+      "title": "NH투자증권 “대한조선, 중대형 유조선 중심 수주 긍정적…주주환원 매력 부각” - 팝콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84NTM2dzBibklhV0FrcFFHRElVUHV6dmxWMVUySm14Z3k0XzluREFmTVZlLW84SExIZk9MX1dncmp6X0pJOWNYZ1dXM3dsUHRIQTJQRGVnd2owTkRRb1hyYmFWR080M2tvMkZPUVJn0gFyQVVfeXFMTzdPeVhGNk1kbWlyNHgwYjQ3ZE8zaGtMSjFQbHVHamo0NzZ0TVlVeF94NVA0d21OZUQ0OEFhYm9tcENISU5MTHp3UVVXeDhuWFdCMG1DVUtrYnZBUU9iSVBqeHM2aG9uWVV2c19EcnRhLU13?oc=5",
+      "source": "팝콘뉴스",
+      "published_raw": "Mon, 21 Dec 2026 22:39:04 GMT",
+      "date": "2026-12-22",
+      "time": "07:39",
+      "matched_keywords": [
+        "수주"
+      ],
+      "news_score": 3,
+      "id": "1a2f876d0b9b3ee4",
+      "ticker": "005940",
+      "company": "NH투자증권",
+      "sector": "",
+      "sources": [
+        "팝콘뉴스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
@@ -13153,6 +14267,27 @@
       "signal_major_article_count": {}
     },
     {
+      "title": "[단독] 삼양식품 '페포' 美 상표 등록 허용…라면·소스는 제외 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PbG1sV3ViYVdVY00xSDBDRC1pd0ZmRWJlNlJMWmtOX29jWDVLSWNjZEtLbG8wc08yMERzaDZyS0RVYk5EUVJYV2swdjVUNE1JSk1XQzNkWWxVTU9CTU93?oc=5",
+      "source": "뉴스1",
+      "published_raw": "Mon, 21 Dec 2026 21:10:00 GMT",
+      "date": "2026-12-22",
+      "time": "06:10",
+      "matched_keywords": [
+        "단독"
+      ],
+      "news_score": 2,
+      "id": "bccc507bef135212",
+      "ticker": "003230",
+      "company": "삼양식품",
+      "sector": "",
+      "sources": [
+        "뉴스1"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
+    },
+    {
       "title": "[단독분석] SK하이닉스 STCO, AI 서비스별 최적 메모리 갈랐다 - 한국데이터경제신문",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01M05RME1pOHBaSjN2RFhnT3RDdy1nTEN4WlFOT1VRTUtfbXZNajRyejg2OWYxcHVOTTVEV0h6eHFLYWw0eExiOHQ1WHRqdGtKekE5cjI0VEpZdERTYS1EakNrSUpobERqdGNKdk9TSjLSAXRBVV95cUxNTHpPTlM1RUIzLV9uTTBDZ1VLWjh5SmZQeVZPRGZabzNzTlJ4dWtqeVgyVklmTzQ5TVllazZVMU1qaWx2WXczN0k1VllXd25HQ0FNUzdmZDh3azFld3pFSHhnWWx2TENxYXRPcTYzNVYxR0tUcQ?oc=5",
       "source": "한국데이터경제신문",
@@ -13174,8 +14309,29 @@
         "단독"
       ],
       "signal_major_article_count": {
-        "단독": 5
+        "단독": 6
       }
+    },
+    {
+      "title": "美 대형 건설사와 잇단 ‘다년•독점 계약’⋯ 삼성•LG, 북미 빌더 가전영토 확장 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12dkc5ZGVrZHBnX0dvT2NQQi1ZM1hQcHZwOGJpOXg0TldTa2hfZ1JDcU02WUhOV2JObjlLaHJvYnlsemtJZC1CTXlfc3FFd1lFQmhXVUs5NGFfQQ?oc=5",
+      "source": "브릿지경제",
+      "published_raw": "Mon, 21 Dec 2026 21:01:00 GMT",
+      "date": "2026-12-22",
+      "time": "06:01",
+      "matched_keywords": [
+        "독점"
+      ],
+      "news_score": 4,
+      "id": "704cb0362bd9f0fe",
+      "ticker": "066570",
+      "company": "LG전자",
+      "sector": "",
+      "sources": [
+        "브릿지경제"
+      ],
+      "signal_keywords": [],
+      "signal_major_article_count": {}
     },
     {
       "title": "美 대형 건설사와 잇단 ‘다년•독점 계약’⋯ 삼성•LG, 북미 빌더 가전영토 확장 - 브릿지경제",
@@ -13220,22 +14376,22 @@
       "signal_major_article_count": {}
     },
     {
-      "title": "[단독] 코스맥스바이오, PB 유통 전담 자회사 ‘옵티퓨처헬스’ 설립 - 대한경제",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83Z09tb0hfTmNTQl9hc0lTWW1ldGlEYXozSmhmS2M5a0tpbDB3WDZIOXdpb2NqaE5ua3lEUndtZTlPeW40Tm5zX3ROSENEYnBuWDU0cllnX2xrY2VqU3laaDFtdjhFSGpDTDEtMGRfRTdnTUU?oc=5",
-      "source": "대한경제",
-      "published_raw": "Mon, 21 Dec 2026 20:40:18 GMT",
+      "title": "[단독] 美, 우주 부품 수출통제 완화…영·호·캐나다 면제, 한국 제외 - 뉴스버스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56N0hxS3RqbE92ZVUtTEdJd2dLV0JRZVVaQ0NnTjQwS2RyZ19qZmx6UVFmQW9hTzlTMHlpTE5sTEFMOTBfUHpUV3hQcDVMLUVVNjVFSzhvZFJGLWROT2ktRWV6RGFCNERHaFHSAW5BVV95cUxPdFViOWczLXFyZ056bEhGWUFYZDVweFV2ZmE5cGxxd1dZZFl3VFBQMEV5RkU4X3FnZmpvT0JQdThhTTMtRXR6Qk1rTWFsYkRZQl8tNHIyTkpyZFVmS0RycFJjZHJnVlg2c04xTGo1Zw?oc=5",
+      "source": "뉴스버스",
+      "published_raw": "Mon, 21 Dec 2026 20:51:51 GMT",
       "date": "2026-12-22",
-      "time": "05:40",
+      "time": "05:51",
       "matched_keywords": [
         "단독"
       ],
       "news_score": 2,
-      "id": "1012135d9bf47591",
-      "ticker": "192820",
-      "company": "코스맥스",
+      "id": "be90aff9ca252d56",
+      "ticker": "047810",
+      "company": "한국항공우주",
       "sector": "",
       "sources": [
-        "대한경제"
+        "뉴스버스"
       ],
       "signal_keywords": [],
       "signal_major_article_count": {}
